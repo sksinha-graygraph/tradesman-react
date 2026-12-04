@@ -7,6 +7,21 @@
 ## Build for upload
     npm run build      # output goes to dist/
 
+## Push source and deployment branches
+
+- `main` contains the React source, including `src/` and the source `public/` folder. Generated `dist/` files are ignored.
+- The Git branch `public` contains only the **contents** of `dist/` at its root, including `.htaccess` and `api/`.
+
+After editing, commit your source on `main`, then deploy:
+
+```sh
+git add .
+git commit -m "Update website"
+npm run deploy
+```
+
+Deployment requires a clean working tree, builds the site, pushes `main`, and updates the existing `public` branch using a temporary checkout. It preserves branch history and does not use force pushes. Git credentials must have push access to `origin`. If either push fails, fix the reported problem and run `npm run deploy` again. Your working checkout stays on `main`.
+
 ## Where things are
 - src/pages/*.jsx: one component per page (Home, About, Services, ResidentialPainting, DrywallInstallation, DrywallRepair, Projects, Testimonials, Contact). Edit the JSX directly.
 - src/components/Header.jsx and Footer.jsx: shared header and footer.
