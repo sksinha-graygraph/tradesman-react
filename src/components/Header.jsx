@@ -34,6 +34,9 @@ export default function Header() {
             <Link to="/testimonials" className={navCls(pathname, "/testimonials")}>
               {"Testimonials"}
             </Link>
+            <a href="https://blog.tradesmanpainting.com" className="font-[500] transition-colors text-black hover:text-primary" target="_blank" rel="noopener noreferrer">
+              {"Blog"}
+            </a>
             <Link to="/contact" className={navCls(pathname, "/contact")}>
               {"Contact"}
             </Link>
@@ -65,6 +68,7 @@ export default function Header() {
           <Link to="/services" onClick={() => setOpen(false)} className="font-[500] text-black">Services</Link>
           <Link to="/projects" onClick={() => setOpen(false)} className="font-[500] text-black">Projects</Link>
           <Link to="/testimonials" onClick={() => setOpen(false)} className="font-[500] text-black">Testimonials</Link>
+          <a href="https://blog.tradesmanpainting.com" onClick={() => setOpen(false)} className="font-[500] text-black">Blog</a>
           <Link to="/contact" onClick={() => setOpen(false)} className="font-[500] text-black">Contact</Link>
         </nav>
       )}
