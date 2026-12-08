@@ -129,10 +129,6 @@ export default function Contact() {
                     <a href="mailto:tradesmanpainting@gmail.com" className="text-muted-foreground text-sm md:text-base hover:text-primary transition-colors break-all">
                       {"tradesmanpainting@gmail.com"}
                     </a>
-                    <br />
-                    <a href="mailto:nebula@digitalguider.com" className="text-muted-foreground text-sm md:text-base hover:text-primary transition-colors break-all font-bold">
-                      {"nebula@digitalguider.com"}
-                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3 md:gap-4">
