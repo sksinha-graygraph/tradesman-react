@@ -102,6 +102,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/blog" className="text-white/60 hover:text-white transition-colors text-sm md:text-base">
+                  {"\u2022 Blog"}
+                </Link>
+              </li>
+              <li>
                 <Link to="/contact" className="text-white/60 hover:text-white transition-colors text-sm md:text-base">
                   {"• Contact Us"}
                 </Link>

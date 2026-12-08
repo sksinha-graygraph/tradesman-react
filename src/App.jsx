@@ -13,6 +13,7 @@ import DrywallRepair from "./pages/DrywallRepair.jsx";
 import Projects from "./pages/Projects.jsx";
 import Testimonials from "./pages/Testimonials.jsx";
 import Contact from "./pages/Contact.jsx";
+import Blog from "./pages/Blog.jsx";
 import titles from "./routes.json";
 
 const routes = [
@@ -26,6 +27,7 @@ const routes = [
   { path: "/drywall-repair", Component: DrywallRepair },
   { path: "/projects", Component: Projects },
   { path: "/testimonials", Component: Testimonials },
+  { path: "/blog", Component: Blog },
   { path: "/contact", Component: Contact },
 ];
 
