@@ -1,6 +1,26 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
 export default function DrywallRepair() {
+  useEffect(() => {
+    let description = document.querySelector('meta[name="description"]');
+    const previousDescription = description?.content;
+    if (!description) {
+      description = document.createElement("meta");
+      description.name = "description";
+      document.head.appendChild(description);
+    }
+    description.content = "Need reliable drywall repair near you? Get professional drywall crack and water damage repair services. Restore damaged walls with quality drywall solutions.";
+
+    return () => {
+      if (previousDescription === undefined) {
+        description.remove();
+      } else {
+        description.content = previousDescription;
+      }
+    };
+  }, []);
+
   return (
     <main>
       <div role="region" aria-label="Notifications (F8)" tabIndex="-1" style={{pointerEvents: "none"}}>
