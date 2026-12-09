@@ -1,3 +1,5 @@
+import DeferredBackground from "../components/DeferredBackground.jsx";
+import Image from "../components/Image.jsx";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 
@@ -14,7 +16,7 @@ export default function Services() {
     <main>
       <section className="relative pt-24 pb-24 lg:pt-40 lg:pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/assets/services-banner-BhXjwjyW.jpg" alt="" className="w-full h-full object-cover object-center" />
+          <Image src="/assets/optimized/services-banner-BhXjwjyW.ef905abb73.webp" loading="eager" fetchPriority="high" sizes="100vw" alt="" className="w-full h-full object-cover object-center" />
           <div className="absolute inset-0 bg-foreground/85" />
         </div>
         <div className="absolute inset-0 overflow-hidden z-[1]">
@@ -142,7 +144,7 @@ export default function Services() {
           </div>
         </div>
       </section>
-      <section id="services" className="py-12 md:py-16 lg:py-20 relative" style={{backgroundImage: "linear-gradient(rgba(30, 35, 48, 0.92), rgba(30, 35, 48, 0.95)), url(\"/assets/paint-bg-services-Dfnuqpeg.jpg\")", backgroundSize: "cover", backgroundPosition: "center center", backgroundAttachment: "fixed"}}>
+      <DeferredBackground as="section" id="services" className="py-12 md:py-16 lg:py-20 relative" style={{backgroundImage: "linear-gradient(rgba(30, 35, 48, 0.92), rgba(30, 35, 48, 0.95)), url(\"/assets/optimized/paint-bg-services-Dfnuqpeg.3082537af6.webp\")", backgroundSize: "cover", backgroundPosition: "center center", backgroundAttachment: "fixed"}}>
         <div className="container mx-auto px-4 md:px-8 lg:px-20 relative z-10">
           <div className="text-center mb-8 md:mb-12">
             <span className="inline-flex items-center justify-center gap-2 text-primary mb-4">
@@ -180,7 +182,7 @@ export default function Services() {
             {activeCategory.services.map((service) => (
               <article key={service.title} className="group relative overflow-hidden rounded-xl md:rounded-2xl">
                 <div className="aspect-[3/4] overflow-hidden">
-                  <img src={service.image} alt={service.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                  <Image src={service.image} alt={service.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-3 md:p-4 lg:p-6">
@@ -191,7 +193,7 @@ export default function Services() {
             ))}
           </div>
         </div>
-      </section>
+      </DeferredBackground>
       <section className="py-16 md:py-24 bg-white relative overflow-hidden border-t border-slate-100">
         <div className="container mx-auto px-4 md:px-8 lg:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-[4.2fr_5.8fr] gap-12 lg:gap-16 items-center">
@@ -359,9 +361,9 @@ export default function Services() {
         </div>
       </section>
       <section className="py-12 md:py-20 lg:py-20 relative overflow-hidden">
-        <div className="absolute inset-0 z-0 bg-fixed bg-center bg-cover" style={{backgroundImage: "url(\"/assets/paint-bg-projects-DDmL-5gE.jpg\")", backgroundAttachment: "fixed"}}>
+        <DeferredBackground as="div" className="absolute inset-0 z-0 bg-fixed bg-center bg-cover" style={{backgroundImage: "url(\"/assets/optimized/paint-bg-projects-DDmL-5gE.5f80898692.webp\")", backgroundAttachment: "fixed"}}>
           <div className="absolute inset-0 bg-foreground/85" />
-        </div>
+        </DeferredBackground>
         <div className="container mx-auto px-4 md:px-8 lg:px-20 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <span className="inline-flex items-center gap-2 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium tracking-wider uppercase bg-primary/20 text-primary-foreground">

@@ -1,3 +1,4 @@
+import Image from "../components/Image.jsx";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 
@@ -29,7 +30,7 @@ export default function Blog() {
     <main>
       <section className="relative pt-24 pb-24 lg:pt-40 lg:pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/assets/about-banner-rZeUWmLP.jpg" alt="" className="w-full h-full object-cover object-center" />
+          <Image src="/assets/optimized/about-banner-rZeUWmLP.562885279f.webp" loading="eager" fetchPriority="high" sizes="100vw" alt="" className="w-full h-full object-cover object-center" />
           <div className="absolute inset-0 bg-foreground/85" />
         </div>
         <div className="container mx-auto px-4 md:px-8 lg:px-20 relative z-10 text-center text-white">

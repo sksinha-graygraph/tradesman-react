@@ -1,3 +1,4 @@
+import Image from "../components/Image.jsx";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import "../styles/interior-painting.css";
@@ -49,7 +50,7 @@ export default function PetalumaLocation() {
   return (
     <main className="interior-page petaluma-matched-page">
       <section className="interior-hero">
-        <div className="interior-hero__image" aria-hidden="true" style={{ backgroundImage: "url('/assets/exterior-painting-tfteCfKm.jpg')" }} />
+        <div className="interior-hero__image" aria-hidden="true" style={{ backgroundImage: "url('/assets/optimized/exterior-painting-tfteCfKm.da96bbb51d.webp')" }} />
         <div className="interior-hero__shade" aria-hidden="true" />
         <div className="interior-wrap interior-hero__content">
           <div className="interior-hero__copy">
@@ -79,13 +80,13 @@ export default function PetalumaLocation() {
             <ul className="petaluma-source-list"><li>Living rooms, dens, and family gathering spots</li><li>Master bedrooms, kids' rooms, and guest spaces</li><li>Kitchen walls and dining areas</li><li>Hallways, stairwells, and entryways</li><li>Baseboards, doors, window trim, and ceilings</li></ul>
             <p>Room use dictates the finish. Kitchens and hallways get splashed and scuffed, so they need tough, washable paints. Bedrooms and sitting rooms usually look better with soft, flat finishes.</p>
           </div>
-          <figure className="interior-routines__photo"><img src="/assets/interior-repaints-3-C4bWQ3lW.jpg" alt="" loading="lazy" /></figure>
+          <figure className="interior-routines__photo"><Image src="/assets/optimized/interior-repaints-3-C4bWQ3lW.9f163c8845.webp" alt="" loading="lazy" /></figure>
         </div>
       </section>
 
       <section className="interior-color">
         <div className="interior-wrap interior-color__grid">
-          <div className="interior-color__image"><img src="/assets/exterior-painting-1.webp" alt="" loading="lazy" /></div>
+          <div className="interior-color__image"><Image src="/assets/optimized/exterior-painting-1.6bb8710db0.webp" alt="" loading="lazy" /></div>
           <div className="interior-color__copy">
             <h2>Exterior Painting Built for Petaluma Weather</h2>
             <p>Petaluma weather takes a toll on house exteriors. Rainy winters, hot summer sun, and steady wind eventually cause paint to fade, chalk, or flake off entirely. Once that happens, bare siding gets exposed to water damage.</p>

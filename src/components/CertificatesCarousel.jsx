@@ -1,3 +1,4 @@
+import Image from "./Image.jsx";
 import { useCallback, useEffect, useState } from "react";
 import certificates from "../data/certificates.js";
 
@@ -60,7 +61,7 @@ export default function CertificatesCarousel() {
               <div key={c.id} className="flex-shrink-0 px-1.5 md:px-3" style={{ width: `${100 / visible}%` }}>
                 <div className="bg-card rounded-lg md:rounded-xl p-3 md:p-4 shadow-soft hover:shadow-medium transition-shadow h-full">
                   <div className="aspect-[4/3] mb-3 md:mb-4 rounded-lg overflow-hidden bg-white flex items-center justify-center p-2 md:p-4">
-                    <img src={c.image} alt={c.title} loading="lazy" className="max-w-full max-h-full object-contain" />
+                    <Image src={c.image} alt={c.title} loading="lazy" className="max-w-full max-h-full object-contain" />
                   </div>
                   <h4 className="font-semibold text-xs md:text-sm mb-1 line-clamp-2">{c.title}</h4>
                   <p className="text-muted-foreground text-xs line-clamp-2">{c.organization}</p>

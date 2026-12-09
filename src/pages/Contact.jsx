@@ -1,3 +1,4 @@
+import Image from "../components/Image.jsx";
 import { Link } from "react-router-dom";
 
 import FaqSlider from "../components/FaqSlider.jsx";
@@ -23,7 +24,7 @@ export default function Contact() {
       <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       <section className="relative pt-24 pb-24 lg:pt-40 lg:pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/assets/contact-banner-CpXDc9bf.jpg" alt="" className="w-full h-full object-cover object-top" />
+          <Image src="/assets/optimized/contact-banner-CpXDc9bf.eabee4fea5.webp" loading="eager" fetchPriority="high" sizes="100vw" alt="" className="w-full h-full object-cover object-top" />
           <div className="absolute inset-0 bg-foreground/85" />
         </div>
         <div className="absolute inset-0 overflow-hidden z-[1]">

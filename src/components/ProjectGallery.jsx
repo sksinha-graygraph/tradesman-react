@@ -1,5 +1,7 @@
+import Image from "./Image.jsx";
 import { useCallback, useEffect, useState } from "react";
 import sections from "../data/projectSections.js";
+import useVisible from "./useVisible.js";
 
 // One project-gallery band. Each card cycles through its photos every 3 seconds.
 // The row auto-advances every 5 seconds and shows 1 to 4 cards depending on width.
@@ -7,6 +9,7 @@ export default function ProjectGallery({ index }) {
   const section = sections[index];
   const [current, setCurrent] = useState(0);
   const [visible, setVisible] = useState(4);
+  const [ref, inView] = useVisible();
 
   useEffect(() => {
     const update = () => {
@@ -30,12 +33,13 @@ export default function ProjectGallery({ index }) {
   }, [maxIndex]);
 
   useEffect(() => {
+    if (!inView) return undefined;
     const id = setInterval(next, 5000);
     return () => clearInterval(id);
-  }, [next]);
+  }, [next, inView]);
 
   return (
-    <div className={`py-16 lg:py-20 ${index % 2 === 1 ? "bg-white/5" : ""}`}>
+    <div ref={ref} className={`py-16 lg:py-20 ${index % 2 === 1 ? "bg-white/5" : ""}`}>
       <div className="container mx-auto px-6 md:px-12 lg:px-20">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-10">
           <div>
@@ -100,19 +104,26 @@ export default function ProjectGallery({ index }) {
 
 function ProjectCard({ project }) {
   const [frame, setFrame] = useState(0);
+  const [ref, visible] = useVisible();
+  const [visited, setVisited] = useState([]);
 
   useEffect(() => {
+    if (visible) setVisited((previous) => previous.includes(frame) ? previous : [...previous, frame]);
+  }, [frame, visible]);
+
+  useEffect(() => {
+    if (!visible) return undefined;
     const id = setInterval(() => {
       setFrame((f) => (f + 1) % project.images.length);
     }, 3000);
     return () => clearInterval(id);
-  }, [project.images.length]);
+  }, [project.images.length, visible]);
 
   return (
-    <div className="group relative overflow-hidden rounded-2xl cursor-pointer">
+    <div ref={ref} className="group relative overflow-hidden rounded-2xl cursor-pointer">
       <div className="aspect-[4/5] overflow-hidden relative">
-        {project.images.map((src, i) => (
-          <img
+        {project.images.map((src, i) => visited.includes(i) && (
+          <Image
             key={i}
             src={src}
             alt={`${project.title} ${i + 1}`}

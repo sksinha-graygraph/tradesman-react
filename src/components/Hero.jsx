@@ -1,13 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import Image from "./Image.jsx";
+import slides from "../data/heroSlides.js";
 
 // Hero carousel: four slides, auto-advances every 6 seconds.
-const slides = [
-  { title: "Drywall Expert in Novato, CA", subtitle: "Professional Installation & Repair" },
-  { title: "Professional Tradesman", subtitle: "Specializing in Painting & Drywall" },
-  { title: "Certified Painting", subtitle: "Experts Novato" },
-  { title: "Expert Interior Designer", subtitle: "Transforming Spaces with Style" },
-];
 
 function layerCls(i, current) {
   return i === current ? "opacity-100 z-10" : "opacity-0 z-0";
@@ -21,7 +17,12 @@ function dotCls(i, current) {
 
 export default function Hero() {
   const [current, setCurrent] = useState(0);
+  const [visited, setVisited] = useState([0]);
   const locked = useRef(false);
+
+  useEffect(() => {
+    setVisited((previous) => previous.includes(current) ? previous : [...previous, current]);
+  }, [current]);
 
   const go = (i) => {
     if (locked.current) return;
@@ -37,22 +38,13 @@ export default function Hero() {
 
   return (
     <section id="home" className="relative min-h-[65vh] md:min-h-[80vh] overflow-hidden">
-      <div className={"absolute inset-0 transition-opacity duration-1000 ease-in-out " + layerCls(0, current)}>
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105 transition-transform duration-[8000ms] ease-out" style={{backgroundImage: "url(\"/assets/hero-slide-1-4QWzPFPq.jpg\")", transform: "scale(1)"}} />
-        <div className="absolute inset-0 bg-foreground/70" />
-      </div>
-      <div className={"absolute inset-0 transition-opacity duration-1000 ease-in-out " + layerCls(1, current)}>
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105 transition-transform duration-[8000ms] ease-out" style={{backgroundImage: "url(\"/assets/hero-slide-2-Cui6xn1Q.jpg\")", transform: "scale(1.05)"}} />
-        <div className="absolute inset-0 bg-foreground/70" />
-      </div>
-      <div className={"absolute inset-0 transition-opacity duration-1000 ease-in-out " + layerCls(2, current)}>
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105 transition-transform duration-[8000ms] ease-out" style={{backgroundImage: "url(\"/assets/hero-slide-3-CFCTqtn7.jpg\")", transform: "scale(1.05)"}} />
-        <div className="absolute inset-0 bg-foreground/70" />
-      </div>
-      <div className={"absolute inset-0 transition-opacity duration-1000 ease-in-out " + layerCls(3, current)}>
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105 transition-transform duration-[8000ms] ease-out" style={{backgroundImage: "url(\"/assets/11-Dhp0RlAx.jpeg\")", transform: "scale(1.05)"}} />
-        <div className="absolute inset-0 bg-foreground/70" />
-      </div>
+      {slides.map((slide, i) => (
+        <div key={slide.image} aria-hidden="true" className={"absolute inset-0 transition-opacity duration-1000 ease-in-out " + layerCls(i, current)}>
+          {visited.includes(i) && <Image src={slide.image} alt="" loading="eager" fetchPriority={i === 0 ? "high" : "auto"} sizes="(min-width: 768px) max(100vw, 143vh), max(100vw, 116vh)"
+            className="absolute inset-0 w-full h-full object-cover object-center" style={{ transform: i === 0 ? "scale(1)" : "scale(1.05)" }} />}
+          <div className="absolute inset-0 bg-foreground/70" />
+        </div>
+      ))}
       <button onClick={() => go(current - 1)} className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-30 w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all duration-300 group" aria-label="Previous slide">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-chevron-left w-5 h-5 md:w-6 md:h-6 group-hover:scale-110 transition-transform">
           <path d="m15 18-6-6 6-6" />

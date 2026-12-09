@@ -10,9 +10,9 @@ export default [
         "category": "LIVING ROOM",
         "title": "Living Room Repaint",
         "images": [
-          "/assets/interior-repaints-1-CVo_xODD.jpg",
-          "/assets/interior-repaints-2-CI9tcCVE.jpg",
-          "/assets/interior-repaints-3-C4bWQ3lW.jpg"
+          "/assets/optimized/interior-repaints-1-CVo_xODD.52b4529d2e.webp",
+          "/assets/optimized/interior-repaints-2-CI9tcCVE.2af899a970.webp",
+          "/assets/optimized/interior-repaints-3-C4bWQ3lW.9f163c8845.webp"
         ]
       },
       {
@@ -20,9 +20,9 @@ export default [
         "category": "BEDROOM",
         "title": "Master Bedroom Refresh",
         "images": [
-          "/assets/interior-repaints-4-rEjx78bs.jpg",
-          "/assets/interior-repaints-5-D-8YFlIf.jpg",
-          "/assets/interior-repaints-6-7Xxkkm3p.jpg"
+          "/assets/optimized/interior-repaints-4-rEjx78bs.b241699b6e.webp",
+          "/assets/optimized/interior-repaints-5-D-8YFlIf.129665f30e.webp",
+          "/assets/optimized/interior-repaints-6-7Xxkkm3p.2fa7e790b8.webp"
         ]
       },
       {
@@ -30,9 +30,9 @@ export default [
         "category": "HALLWAY",
         "title": "Hallway Transformation",
         "images": [
-          "/assets/interior-repaints-7-DEEqWiQW.jpg",
-          "/assets/interior-repaints-8-uQLsHsib.jpg",
-          "/assets/interior-repaints-1-CVo_xODD.jpg"
+          "/assets/optimized/interior-repaints-7-DEEqWiQW.8be1ac9982.webp",
+          "/assets/optimized/interior-repaints-8-uQLsHsib.ee8e990ec5.webp",
+          "/assets/optimized/interior-repaints-1-CVo_xODD.52b4529d2e.webp"
         ]
       },
       {
@@ -40,9 +40,9 @@ export default [
         "category": "DINING ROOM",
         "title": "Dining Area Update",
         "images": [
-          "/assets/interior-repaints-1-CVo_xODD.jpg",
-          "/assets/interior-repaints-4-rEjx78bs.jpg",
-          "/assets/interior-repaints-7-DEEqWiQW.jpg"
+          "/assets/optimized/interior-repaints-1-CVo_xODD.52b4529d2e.webp",
+          "/assets/optimized/interior-repaints-4-rEjx78bs.b241699b6e.webp",
+          "/assets/optimized/interior-repaints-7-DEEqWiQW.8be1ac9982.webp"
         ]
       },
       {
@@ -50,9 +50,9 @@ export default [
         "category": "FAMILY ROOM",
         "title": "Family Room Refresh",
         "images": [
-          "/assets/interior-repaints-2-CI9tcCVE.jpg",
-          "/assets/interior-repaints-5-D-8YFlIf.jpg",
-          "/assets/interior-repaints-8-uQLsHsib.jpg"
+          "/assets/optimized/interior-repaints-2-CI9tcCVE.2af899a970.webp",
+          "/assets/optimized/interior-repaints-5-D-8YFlIf.129665f30e.webp",
+          "/assets/optimized/interior-repaints-8-uQLsHsib.ee8e990ec5.webp"
         ]
       },
       {
@@ -60,9 +60,9 @@ export default [
         "category": "NURSERY",
         "title": "Nursery Makeover",
         "images": [
-          "/assets/interior-repaints-3-C4bWQ3lW.jpg",
-          "/assets/interior-repaints-6-7Xxkkm3p.jpg",
-          "/assets/interior-repaints-1-CVo_xODD.jpg"
+          "/assets/optimized/interior-repaints-3-C4bWQ3lW.9f163c8845.webp",
+          "/assets/optimized/interior-repaints-6-7Xxkkm3p.2fa7e790b8.webp",
+          "/assets/optimized/interior-repaints-1-CVo_xODD.52b4529d2e.webp"
         ]
       }
     ]
@@ -77,9 +77,9 @@ export default [
         "category": "BASEMENT",
         "title": "Basement Renovation",
         "images": [
-          "/assets/remodels-1-BMhFbx9T.jpg",
-          "/assets/remodels-2-D4-plnru.jpg",
-          "/assets/remodels-3-2vD3zcZv.jpg"
+          "/assets/optimized/remodels-1-BMhFbx9T.c9140b83e1.webp",
+          "/assets/optimized/remodels-2-D4-plnru.5f8c113725.webp",
+          "/assets/optimized/remodels-3-2vD3zcZv.a7a7038d7a.webp"
         ]
       },
       {
@@ -87,9 +87,9 @@ export default [
         "category": "KITCHEN",
         "title": "Kitchen Remodel",
         "images": [
-          "/assets/remodels-4-EhIB0DQI.jpg",
-          "/assets/remodels-5-DHcfkx1Q.jpg",
-          "/assets/remodels-6-Ci38QoM9.jpg"
+          "/assets/optimized/remodels-4-EhIB0DQI.10be4e2b45.webp",
+          "/assets/optimized/remodels-5-DHcfkx1Q.5e32323ecd.webp",
+          "/assets/optimized/remodels-6-Ci38QoM9.20ce4012a9.webp"
         ]
       },
       {
@@ -97,9 +97,9 @@ export default [
         "category": "BATHROOM",
         "title": "Bathroom Makeover",
         "images": [
-          "/assets/remodels-7-BIn4Fful.jpg",
-          "/assets/remodels-8-o2Mll29h.jpg",
-          "/assets/remodels-9-CqpM4LaQ.jpg"
+          "/assets/optimized/remodels-7-BIn4Fful.ab994802ed.webp",
+          "/assets/optimized/remodels-8-o2Mll29h.0a73a86b35.webp",
+          "/assets/optimized/remodels-9-CqpM4LaQ.7e63e3e3d0.webp"
         ]
       },
       {
@@ -107,9 +107,9 @@ export default [
         "category": "OFFICE",
         "title": "Home Office Setup",
         "images": [
-          "/assets/remodels-1-BMhFbx9T.jpg",
-          "/assets/remodels-4-EhIB0DQI.jpg",
-          "/assets/remodels-7-BIn4Fful.jpg"
+          "/assets/optimized/remodels-1-BMhFbx9T.c9140b83e1.webp",
+          "/assets/optimized/remodels-4-EhIB0DQI.10be4e2b45.webp",
+          "/assets/optimized/remodels-7-BIn4Fful.ab994802ed.webp"
         ]
       },
       {
@@ -117,9 +117,9 @@ export default [
         "category": "ATTIC",
         "title": "Attic Conversion",
         "images": [
-          "/assets/remodels-2-D4-plnru.jpg",
-          "/assets/remodels-5-DHcfkx1Q.jpg",
-          "/assets/remodels-8-o2Mll29h.jpg"
+          "/assets/optimized/remodels-2-D4-plnru.5f8c113725.webp",
+          "/assets/optimized/remodels-5-DHcfkx1Q.5e32323ecd.webp",
+          "/assets/optimized/remodels-8-o2Mll29h.0a73a86b35.webp"
         ]
       },
       {
@@ -127,9 +127,9 @@ export default [
         "category": "GARAGE",
         "title": "Garage Renovation",
         "images": [
-          "/assets/remodels-3-2vD3zcZv.jpg",
-          "/assets/remodels-6-Ci38QoM9.jpg",
-          "/assets/remodels-9-CqpM4LaQ.jpg"
+          "/assets/optimized/remodels-3-2vD3zcZv.a7a7038d7a.webp",
+          "/assets/optimized/remodels-6-Ci38QoM9.20ce4012a9.webp",
+          "/assets/optimized/remodels-9-CqpM4LaQ.7e63e3e3d0.webp"
         ]
       }
     ]
@@ -144,9 +144,9 @@ export default [
         "category": "KITCHEN CABINETS",
         "title": "Kitchen Cabinet Refinish",
         "images": [
-          "/assets/cabinet-refinishing-1-zGO7NXNm.jpg",
-          "/assets/cabinet-refinishing-2-CwAXbI8e.jpg",
-          "/assets/cabinet-refinishing-3-B-QbF-B1.jpg"
+          "/assets/optimized/cabinet-refinishing-1-zGO7NXNm.30a7aac8d1.webp",
+          "/assets/optimized/cabinet-refinishing-2-CwAXbI8e.821d7095fb.webp",
+          "/assets/optimized/cabinet-refinishing-3-B-QbF-B1.5877f00ae0.webp"
         ]
       },
       {
@@ -154,9 +154,9 @@ export default [
         "category": "BATHROOM CABINETS",
         "title": "Bathroom Vanity Update",
         "images": [
-          "/assets/cabinet-refinishing-4-DC9DGijM.jpg",
-          "/assets/cabinet-refinishing-5-BVKBQCTj.jpg",
-          "/assets/cabinet-refinishing-6-z2fya8Bk.jpg"
+          "/assets/optimized/cabinet-refinishing-4-DC9DGijM.c4165767cc.webp",
+          "/assets/optimized/cabinet-refinishing-5-BVKBQCTj.525b148158.webp",
+          "/assets/optimized/cabinet-refinishing-6-z2fya8Bk.cb04e21b17.webp"
         ]
       },
       {
@@ -164,9 +164,9 @@ export default [
         "category": "BUILT-INS",
         "title": "Custom Built-in Cabinets",
         "images": [
-          "/assets/cabinet-refinishing-7-CvynFrxD.jpg",
-          "/assets/cabinet-refinishing-8-CErXQUc_.jpg",
-          "/assets/cabinet-refinishing-9-7GttHaCC.jpg"
+          "/assets/optimized/cabinet-refinishing-7-CvynFrxD.9c6c1c7b27.webp",
+          "/assets/optimized/cabinet-refinishing-8-CErXQUc_.8198c9d8b9.webp",
+          "/assets/optimized/cabinet-refinishing-9-7GttHaCC.7c5db81786.webp"
         ]
       },
       {
@@ -174,9 +174,9 @@ export default [
         "category": "STORAGE",
         "title": "Storage Cabinet Refresh",
         "images": [
-          "/assets/cabinet-refinishing-1-zGO7NXNm.jpg",
-          "/assets/cabinet-refinishing-4-DC9DGijM.jpg",
-          "/assets/cabinet-refinishing-7-CvynFrxD.jpg"
+          "/assets/optimized/cabinet-refinishing-1-zGO7NXNm.30a7aac8d1.webp",
+          "/assets/optimized/cabinet-refinishing-4-DC9DGijM.c4165767cc.webp",
+          "/assets/optimized/cabinet-refinishing-7-CvynFrxD.9c6c1c7b27.webp"
         ]
       },
       {
@@ -184,9 +184,9 @@ export default [
         "category": "LAUNDRY",
         "title": "Laundry Room Cabinets",
         "images": [
-          "/assets/cabinet-refinishing-2-CwAXbI8e.jpg",
-          "/assets/cabinet-refinishing-5-BVKBQCTj.jpg",
-          "/assets/cabinet-refinishing-8-CErXQUc_.jpg"
+          "/assets/optimized/cabinet-refinishing-2-CwAXbI8e.821d7095fb.webp",
+          "/assets/optimized/cabinet-refinishing-5-BVKBQCTj.525b148158.webp",
+          "/assets/optimized/cabinet-refinishing-8-CErXQUc_.8198c9d8b9.webp"
         ]
       },
       {
@@ -194,9 +194,9 @@ export default [
         "category": "PANTRY",
         "title": "Pantry Cabinet Update",
         "images": [
-          "/assets/cabinet-refinishing-3-B-QbF-B1.jpg",
-          "/assets/cabinet-refinishing-6-z2fya8Bk.jpg",
-          "/assets/cabinet-refinishing-9-7GttHaCC.jpg"
+          "/assets/optimized/cabinet-refinishing-3-B-QbF-B1.5877f00ae0.webp",
+          "/assets/optimized/cabinet-refinishing-6-z2fya8Bk.cb04e21b17.webp",
+          "/assets/optimized/cabinet-refinishing-9-7GttHaCC.7c5db81786.webp"
         ]
       }
     ]
@@ -211,9 +211,9 @@ export default [
         "category": "NEW CONSTRUCTION",
         "title": "New Home Drywall",
         "images": [
-          "/assets/drywall-installation-1-C0mdSS4-.jpg",
-          "/assets/drywall-installation-2-NTrNug5M.jpg",
-          "/assets/drywall-installation-3-B2FR1aho.jpg"
+          "/assets/optimized/drywall-installation-1-C0mdSS4-.79325fccc8.webp",
+          "/assets/optimized/drywall-installation-2-NTrNug5M.e8218ca96b.webp",
+          "/assets/optimized/drywall-installation-3-B2FR1aho.3255e00675.webp"
         ]
       },
       {
@@ -221,9 +221,9 @@ export default [
         "category": "REPAIR",
         "title": "Drywall Patch & Repair",
         "images": [
-          "/assets/drywall-installation-4-Cc7JOQjg.jpg",
-          "/assets/drywall-installation-5-BpOHSnty.jpg",
-          "/assets/drywall-installation-6-ChfRH38O.jpg"
+          "/assets/optimized/drywall-installation-4-Cc7JOQjg.cb3f130686.webp",
+          "/assets/optimized/drywall-installation-5-BpOHSnty.732b82adc6.webp",
+          "/assets/optimized/drywall-installation-6-ChfRH38O.df44ca5897.webp"
         ]
       },
       {
@@ -231,9 +231,9 @@ export default [
         "category": "FINISHING",
         "title": "Professional Finishing",
         "images": [
-          "/assets/drywall-installation-7-DBBlmoua.jpg",
-          "/assets/drywall-installation-8-D6DkxQZ-.jpg",
-          "/assets/drywall-installation-9-B5TLtY6p.jpg"
+          "/assets/optimized/drywall-installation-7-DBBlmoua.6bcd164d6f.webp",
+          "/assets/optimized/drywall-installation-8-D6DkxQZ-.e54636380c.webp",
+          "/assets/optimized/drywall-installation-9-B5TLtY6p.fe7e6a7d69.webp"
         ]
       },
       {
@@ -241,9 +241,9 @@ export default [
         "category": "CEILING",
         "title": "Ceiling Installation",
         "images": [
-          "/assets/drywall-installation-1-C0mdSS4-.jpg",
-          "/assets/drywall-installation-4-Cc7JOQjg.jpg",
-          "/assets/drywall-installation-7-DBBlmoua.jpg"
+          "/assets/optimized/drywall-installation-1-C0mdSS4-.79325fccc8.webp",
+          "/assets/optimized/drywall-installation-4-Cc7JOQjg.cb3f130686.webp",
+          "/assets/optimized/drywall-installation-7-DBBlmoua.6bcd164d6f.webp"
         ]
       },
       {
@@ -251,9 +251,9 @@ export default [
         "category": "PARTITION",
         "title": "Partition Walls",
         "images": [
-          "/assets/drywall-installation-2-NTrNug5M.jpg",
-          "/assets/drywall-installation-5-BpOHSnty.jpg",
-          "/assets/drywall-installation-8-D6DkxQZ-.jpg"
+          "/assets/optimized/drywall-installation-2-NTrNug5M.e8218ca96b.webp",
+          "/assets/optimized/drywall-installation-5-BpOHSnty.732b82adc6.webp",
+          "/assets/optimized/drywall-installation-8-D6DkxQZ-.e54636380c.webp"
         ]
       },
       {
@@ -261,9 +261,9 @@ export default [
         "category": "WATER DAMAGE",
         "title": "Water Damage Repair",
         "images": [
-          "/assets/drywall-installation-3-B2FR1aho.jpg",
-          "/assets/drywall-installation-6-ChfRH38O.jpg",
-          "/assets/drywall-installation-9-B5TLtY6p.jpg"
+          "/assets/optimized/drywall-installation-3-B2FR1aho.3255e00675.webp",
+          "/assets/optimized/drywall-installation-6-ChfRH38O.df44ca5897.webp",
+          "/assets/optimized/drywall-installation-9-B5TLtY6p.fe7e6a7d69.webp"
         ]
       }
     ]
@@ -278,9 +278,9 @@ export default [
         "category": "ORANGE PEEL",
         "title": "Orange Peel Texture",
         "images": [
-          "/assets/drywall-texture-1-B_RtMFrO.jpg",
-          "/assets/drywall-texture-1-B_RtMFrO.jpg",
-          "/assets/drywall-texture-3-DUDyKNuF.jpg"
+          "/assets/optimized/drywall-texture-1-B_RtMFrO.9043849895.webp",
+          "/assets/optimized/drywall-texture-1-B_RtMFrO.9043849895.webp",
+          "/assets/optimized/drywall-texture-3-DUDyKNuF.151967c808.webp"
         ]
       },
       {
@@ -288,9 +288,9 @@ export default [
         "category": "KNOCKDOWN",
         "title": "Knockdown Texture",
         "images": [
-          "/assets/drywall-texture-4-Qnz9Elq9.jpg",
-          "/assets/drywall-texture-5-CZRNiYgJ.jpg",
-          "/assets/drywall-texture-6-C8osaSkj.jpg"
+          "/assets/optimized/drywall-texture-4-Qnz9Elq9.b614342314.webp",
+          "/assets/optimized/drywall-texture-5-CZRNiYgJ.c26ef069ca.webp",
+          "/assets/optimized/drywall-texture-6-C8osaSkj.88d8a69aa1.webp"
         ]
       },
       {
@@ -298,9 +298,9 @@ export default [
         "category": "SMOOTH",
         "title": "Smooth Finish",
         "images": [
-          "/assets/drywall-texture-7-gI-3j8z3.jpg",
-          "/assets/drywall-texture-8-BzOn55eC.jpg",
-          "/assets/drywall-texture-9-D4VYVap8.jpg"
+          "/assets/optimized/drywall-texture-7-gI-3j8z3.71326c6624.webp",
+          "/assets/optimized/drywall-texture-8-BzOn55eC.7ae63c4094.webp",
+          "/assets/optimized/drywall-texture-9-D4VYVap8.825e290342.webp"
         ]
       },
       {
@@ -308,9 +308,9 @@ export default [
         "category": "POPCORN REMOVAL",
         "title": "Popcorn Ceiling Removal",
         "images": [
-          "/assets/drywall-texture-1-B_RtMFrO.jpg",
-          "/assets/drywall-texture-4-Qnz9Elq9.jpg",
-          "/assets/drywall-texture-7-gI-3j8z3.jpg"
+          "/assets/optimized/drywall-texture-1-B_RtMFrO.9043849895.webp",
+          "/assets/optimized/drywall-texture-4-Qnz9Elq9.b614342314.webp",
+          "/assets/optimized/drywall-texture-7-gI-3j8z3.71326c6624.webp"
         ]
       },
       {
@@ -318,9 +318,9 @@ export default [
         "category": "SKIP TROWEL",
         "title": "Skip Trowel Texture",
         "images": [
-          "/assets/drywall-texture-1-B_RtMFrO.jpg",
-          "/assets/drywall-texture-5-CZRNiYgJ.jpg",
-          "/assets/drywall-texture-8-BzOn55eC.jpg"
+          "/assets/optimized/drywall-texture-1-B_RtMFrO.9043849895.webp",
+          "/assets/optimized/drywall-texture-5-CZRNiYgJ.c26ef069ca.webp",
+          "/assets/optimized/drywall-texture-8-BzOn55eC.7ae63c4094.webp"
         ]
       },
       {
@@ -328,9 +328,9 @@ export default [
         "category": "SAND SWIRL",
         "title": "Sand Swirl Finish",
         "images": [
-          "/assets/drywall-texture-3-DUDyKNuF.jpg",
-          "/assets/drywall-texture-6-C8osaSkj.jpg",
-          "/assets/drywall-texture-9-D4VYVap8.jpg"
+          "/assets/optimized/drywall-texture-3-DUDyKNuF.151967c808.webp",
+          "/assets/optimized/drywall-texture-6-C8osaSkj.88d8a69aa1.webp",
+          "/assets/optimized/drywall-texture-9-D4VYVap8.825e290342.webp"
         ]
       }
     ]
@@ -345,9 +345,9 @@ export default [
         "category": "TRIM & MOLDING",
         "title": "Trim Restoration",
         "images": [
-          "/assets/wood-restoration-1-CzqETOdo.jpg",
-          "/assets/wood-restoration-2-BoE1GSm9.jpg",
-          "/assets/wood-restoration-3-Bc5U3FH6.jpg"
+          "/assets/optimized/wood-restoration-1-CzqETOdo.97bf0232c4.webp",
+          "/assets/optimized/wood-restoration-2-BoE1GSm9.1095d36645.webp",
+          "/assets/optimized/wood-restoration-3-Bc5U3FH6.50689059a9.webp"
         ]
       },
       {
@@ -355,9 +355,9 @@ export default [
         "category": "DOORS",
         "title": "Door Refinishing",
         "images": [
-          "/assets/wood-restoration-4-CnbVKsvt.jpg",
-          "/assets/wood-restoration-5-B5Th83TK.jpg",
-          "/assets/wood-restoration-6-BHE4Efdw.jpg"
+          "/assets/optimized/wood-restoration-4-CnbVKsvt.7fe5961c6a.webp",
+          "/assets/optimized/wood-restoration-5-B5Th83TK.53ab5a57d1.webp",
+          "/assets/optimized/wood-restoration-6-BHE4Efdw.b2bd4c3627.webp"
         ]
       },
       {
@@ -365,9 +365,9 @@ export default [
         "category": "RAILINGS",
         "title": "Stair Railing Restore",
         "images": [
-          "/assets/wood-restoration-7-0BqoM5EX.jpg",
-          "/assets/wood-restoration-8-DLNiW-dY.jpg",
-          "/assets/wood-restoration-3-Bc5U3FH6.jpg"
+          "/assets/optimized/wood-restoration-7-0BqoM5EX.e45436eb5b.webp",
+          "/assets/optimized/wood-restoration-8-DLNiW-dY.80881af342.webp",
+          "/assets/optimized/wood-restoration-3-Bc5U3FH6.50689059a9.webp"
         ]
       },
       {
@@ -375,9 +375,9 @@ export default [
         "category": "DOOR STRIPPING",
         "title": "Door Paint Stripping",
         "images": [
-          "/assets/wood-restoration-10-BYELa0Ie.jpg",
-          "/assets/wood-restoration-11-CxT5vB5U.jpg",
-          "/assets/wood-restoration-12-CJZTZ47Z.jpg"
+          "/assets/optimized/wood-restoration-10-BYELa0Ie.2ff0d006ea.webp",
+          "/assets/optimized/wood-restoration-11-CxT5vB5U.6cd90b10b3.webp",
+          "/assets/optimized/wood-restoration-12-CJZTZ47Z.071ce4a715.webp"
         ]
       },
       {
@@ -385,9 +385,9 @@ export default [
         "category": "DOOR PAINTING",
         "title": "Door Painting & Finish",
         "images": [
-          "/assets/wood-restoration-13-BIOSDBcB.jpg",
-          "/assets/wood-restoration-14-C6AlOvVy.jpg",
-          "/assets/wood-restoration-15-Dnh4kIP0.jpg"
+          "/assets/optimized/wood-restoration-13-BIOSDBcB.97bd0a3b70.webp",
+          "/assets/optimized/wood-restoration-14-C6AlOvVy.15bef86a0a.webp",
+          "/assets/optimized/wood-restoration-15-Dnh4kIP0.d80f3986bf.webp"
         ]
       },
       {
@@ -395,9 +395,9 @@ export default [
         "category": "DOOR RESTORATION",
         "title": "Front Door Restoration",
         "images": [
-          "/assets/wood-restoration-16-De3SCHiK.jpg",
-          "/assets/wood-restoration-17-MRBQMhlO.jpg",
-          "/assets/wood-restoration-18-C6Sf_4eA.jpg"
+          "/assets/optimized/wood-restoration-16-De3SCHiK.667687ed6f.webp",
+          "/assets/optimized/wood-restoration-17-MRBQMhlO.28526e569e.webp",
+          "/assets/optimized/wood-restoration-18-C6Sf_4eA.a1f7c2ffd5.webp"
         ]
       }
     ]
@@ -412,9 +412,9 @@ export default [
         "category": "CROWN MOLDING",
         "title": "Crown Molding Detail",
         "images": [
-          "/assets/fine-interior-1-SLh6qXU4.jpg",
-          "/assets/fine-interior-2-DrSLZtsG.jpg",
-          "/assets/fine-interior-3-ryxjDr3N.jpg"
+          "/assets/optimized/fine-interior-1-SLh6qXU4.50b620ee4e.webp",
+          "/assets/optimized/fine-interior-2-DrSLZtsG.f50baecaa1.webp",
+          "/assets/optimized/fine-interior-3-ryxjDr3N.457b9d0354.webp"
         ]
       },
       {
@@ -422,9 +422,9 @@ export default [
         "category": "WAINSCOTING",
         "title": "Wainscoting Installation",
         "images": [
-          "/assets/fine-interior-4-D1QZn0fr.jpg",
-          "/assets/fine-interior-5-FRypHipO.jpg",
-          "/assets/fine-interior-6-BwzocaVg.jpg"
+          "/assets/optimized/fine-interior-4-D1QZn0fr.51cfc28a7d.webp",
+          "/assets/optimized/fine-interior-5-FRypHipO.30e9981943.webp",
+          "/assets/optimized/fine-interior-6-BwzocaVg.ffb85066b1.webp"
         ]
       },
       {
@@ -432,9 +432,9 @@ export default [
         "category": "ACCENT WALLS",
         "title": "Decorative Accent Wall",
         "images": [
-          "/assets/fine-interior-7-DEtoZLGX.jpg",
-          "/assets/fine-interior-8-D7RHcfuL.jpg",
-          "/assets/fine-interior-9-wrY68TXH.jpg"
+          "/assets/optimized/fine-interior-7-DEtoZLGX.73082b7472.webp",
+          "/assets/optimized/fine-interior-8-D7RHcfuL.d3b18e9c84.webp",
+          "/assets/optimized/fine-interior-9-wrY68TXH.7dad6570b0.webp"
         ]
       },
       {
@@ -442,9 +442,9 @@ export default [
         "category": "SPECIALTY",
         "title": "Specialty Finishes",
         "images": [
-          "/assets/fine-interior-1-SLh6qXU4.jpg",
-          "/assets/fine-interior-4-D1QZn0fr.jpg",
-          "/assets/fine-interior-7-DEtoZLGX.jpg"
+          "/assets/optimized/fine-interior-1-SLh6qXU4.50b620ee4e.webp",
+          "/assets/optimized/fine-interior-4-D1QZn0fr.51cfc28a7d.webp",
+          "/assets/optimized/fine-interior-7-DEtoZLGX.73082b7472.webp"
         ]
       },
       {
@@ -452,9 +452,9 @@ export default [
         "category": "FAUX FINISH",
         "title": "Faux Finish Technique",
         "images": [
-          "/assets/fine-interior-2-DrSLZtsG.jpg",
-          "/assets/fine-interior-5-FRypHipO.jpg",
-          "/assets/fine-interior-8-D7RHcfuL.jpg"
+          "/assets/optimized/fine-interior-2-DrSLZtsG.f50baecaa1.webp",
+          "/assets/optimized/fine-interior-5-FRypHipO.30e9981943.webp",
+          "/assets/optimized/fine-interior-8-D7RHcfuL.d3b18e9c84.webp"
         ]
       },
       {
@@ -462,9 +462,9 @@ export default [
         "category": "VENETIAN",
         "title": "Venetian Plaster",
         "images": [
-          "/assets/fine-interior-3-ryxjDr3N.jpg",
-          "/assets/fine-interior-6-BwzocaVg.jpg",
-          "/assets/fine-interior-9-wrY68TXH.jpg"
+          "/assets/optimized/fine-interior-3-ryxjDr3N.457b9d0354.webp",
+          "/assets/optimized/fine-interior-6-BwzocaVg.ffb85066b1.webp",
+          "/assets/optimized/fine-interior-9-wrY68TXH.7dad6570b0.webp"
         ]
       }
     ]
@@ -479,9 +479,9 @@ export default [
         "category": "MODERN DESIGN",
         "title": "Contemporary Style",
         "images": [
-          "/assets/1-DjSo_hxL.jpeg",
-          "/assets/2-DKJdZ1Lp.jpeg",
-          "/assets/3-Csv09o-Y.jpeg"
+          "/assets/optimized/1-DjSo_hxL.a575ae3c0e.webp",
+          "/assets/optimized/2-DKJdZ1Lp.0c20a46644.webp",
+          "/assets/optimized/3-Csv09o-Y.6b482d9b0a.webp"
         ]
       },
       {
@@ -489,9 +489,9 @@ export default [
         "category": "CLASSIC ELEGANCE",
         "title": "Elegant Spaces",
         "images": [
-          "/assets/4-C5nJlBeA.jpeg",
-          "/assets/5-BY12uge2.jpeg",
-          "/assets/6-Cyq7uDzc.jpeg"
+          "/assets/optimized/4-C5nJlBeA.2eca57d513.webp",
+          "/assets/optimized/5-BY12uge2.a99b2563bf.webp",
+          "/assets/optimized/6-Cyq7uDzc.b6c28328c8.webp"
         ]
       },
       {
@@ -499,9 +499,9 @@ export default [
         "category": "CUSTOM LAYOUTS",
         "title": "Space Planning",
         "images": [
-          "/assets/7-CsViDO1F.jpeg",
-          "/assets/8-C4j9KY40.jpeg",
-          "/assets/9-UN6-VFGB.jpeg"
+          "/assets/optimized/7-CsViDO1F.c6a8b1ff02.webp",
+          "/assets/optimized/8-C4j9KY40.579d0e680a.webp",
+          "/assets/optimized/9-UN6-VFGB.c633a1b6af.webp"
         ]
       },
       {
@@ -509,9 +509,9 @@ export default [
         "category": "COLOR SCHEMES",
         "title": "Color Coordination",
         "images": [
-          "/assets/10-BVN5wMLZ.jpeg",
-          "/assets/11-Dhp0RlAx.jpeg",
-          "/assets/12-F8FVFhkV.jpeg"
+          "/assets/optimized/10-BVN5wMLZ.11945f0e3b.webp",
+          "/assets/optimized/11-Dhp0RlAx.a38302cbc7.webp",
+          "/assets/optimized/12-F8FVFhkV.8ce495c504.webp"
         ]
       },
       {
@@ -519,9 +519,9 @@ export default [
         "category": "LIGHTING DESIGN",
         "title": "Ambient Lighting",
         "images": [
-          "/assets/12-F8FVFhkV.jpeg",
-          "/assets/14-D_ddARRc.jpeg",
-          "/assets/15-D3VDucwN.jpeg"
+          "/assets/optimized/12-F8FVFhkV.8ce495c504.webp",
+          "/assets/optimized/14-D_ddARRc.feca11a177.webp",
+          "/assets/optimized/15-D3VDucwN.e80acd0be4.webp"
         ]
       },
       {
@@ -529,9 +529,9 @@ export default [
         "category": "FINISHING TOUCHES",
         "title": "Decor Details",
         "images": [
-          "/assets/16-BUzgyGl7.jpeg",
-          "/assets/1-DjSo_hxL.jpeg",
-          "/assets/2-DKJdZ1Lp.jpeg"
+          "/assets/optimized/16-BUzgyGl7.2b9e1dc095.webp",
+          "/assets/optimized/1-DjSo_hxL.a575ae3c0e.webp",
+          "/assets/optimized/2-DKJdZ1Lp.0c20a46644.webp"
         ]
       }
     ]

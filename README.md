@@ -33,7 +33,17 @@ Deployment requires a clean working tree, builds the site, pushes `main`, and up
 ## Notes
 - The three landing pages (residential-painting, drywall-installation, drywall-repair) include their own footers, so the shared footer is not shown on those routes.
 - Home and Contact forms submit to `public/api/contact.php`. Both show sending, success, and error feedback without opening an email app.
-- Carousels other than the hero (services tabs, project slides, certifications, testimonials, before/after) are currently static markup. They are the next step to make interactive.
+- Page routes are loaded on demand. Gallery and luxury carousels pause when offscreen, and images load as needed.
+
+## SEO and performance audit changes
+
+- `npm run build` writes a separate HTML file for each public route, with its own canonical URL and page title. The HTML is a React app shell; the page content is rendered by React. `src/routes.json` is the source for titles and the generated XML sitemap. Add new public routes there as well as in `src/App.jsx`.
+- The preferred origin is `https://www.tradesmanpainting.com`. The build writes `dist/sitemap.xml` and a matching sitemap reference in `dist/robots.txt`. `public/sitemap.xml` supplies the same routes during development; keep it in sync when adding a route. Apache serves real files and each route's HTML before the React fallback, so the sitemap is served as XML. Vite preview also serves the generated page metadata at extensionless URLs.
+- Upload the **whole** `dist/` folder contents, including the page directories, `assets/optimized/`, `.htaccess`, `robots.txt`, and `sitemap.xml`. The Apache configuration enables text compression and long-lived asset caching where the hosting modules are available. HTML, XML, and robots.txt revalidate on each request.
+- Images use WebP variants, intrinsic dimensions, and lazy loading through `src/components/Image.jsx`. Above-the-fold banners load eagerly, and the current route's hero image is preloaded. Decorative backgrounds and hidden carousel images wait until needed. Original images remain available for existing external links.
+- After adding or replacing a source image in `public/assets/`, run `python scripts/optimize-images.py` (requires Pillow), then commit the generated assets and `src/data/imageDimensions.json` together with the updated source references. The generator reuses unchanged output and updates references to replaced images.
+- YouTube players load when the visitor presses Play. Analytics events queue immediately; the two existing Google scripts load on the first interaction or during idle time after a three-second delay following page load.
+- Run `npm run test:audit` to build and check every page's canonical tag and sitemap coverage. After deployment, rerun PageSpeed Insights for mobile and desktop; local download measurements do not predict a production Lighthouse score or hosting response time.
 
 ## Contact forms on Hostinger
 

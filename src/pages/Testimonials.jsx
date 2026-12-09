@@ -1,3 +1,5 @@
+import DeferredBackground from "../components/DeferredBackground.jsx";
+import Image from "../components/Image.jsx";
 import { Link } from "react-router-dom";
 
 import TestimonialsCarousel from "../components/TestimonialsCarousel.jsx";
@@ -7,7 +9,7 @@ export default function Testimonials() {
     <main>
       <section className="relative pt-24 pb-24 lg:pt-40 lg:pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/assets/testimonials-banner-C2_2haSt.jpg" alt="" className="w-full h-full object-cover object-top" />
+          <Image src="/assets/optimized/testimonials-banner-C2_2haSt.68f6a3d267.webp" loading="eager" fetchPriority="high" sizes="100vw" alt="" className="w-full h-full object-cover object-top" />
           <div className="absolute inset-0 bg-foreground/85" />
         </div>
         <div className="absolute inset-0 overflow-hidden z-[1]">
@@ -63,9 +65,9 @@ export default function Testimonials() {
         </div>
       </section>
       <section className="py-12 md:py-20 lg:py-20 relative overflow-hidden">
-        <div className="absolute inset-0 z-0 bg-fixed bg-center bg-cover" style={{backgroundImage: "url(\"/assets/paint-bg-projects-DDmL-5gE.jpg\")", backgroundAttachment: "fixed"}}>
+        <DeferredBackground as="div" className="absolute inset-0 z-0 bg-fixed bg-center bg-cover" style={{backgroundImage: "url(\"/assets/optimized/paint-bg-projects-DDmL-5gE.5f80898692.webp\")", backgroundAttachment: "fixed"}}>
           <div className="absolute inset-0 bg-foreground/85" />
-        </div>
+        </DeferredBackground>
         <div className="container mx-auto px-4 md:px-8 lg:px-20 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <span className="inline-flex items-center gap-2 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium tracking-wider uppercase bg-primary/20 text-primary-foreground">

@@ -1,3 +1,6 @@
+import DeferredBackground from "../components/DeferredBackground.jsx";
+import VideoPreview from "../components/VideoPreview.jsx";
+import Image from "../components/Image.jsx";
 import { Link } from "react-router-dom";
 import Hero from "../components/Hero.jsx";
 import InquiryForm from "../components/InquiryForm.jsx";
@@ -52,7 +55,7 @@ export default function Home() {
             <div className="group relative" style={{animationDelay: "0ms"}}>
               <div className="bg-card rounded-xl overflow-hidden border border-border/50 hover:border-primary/30 shadow-soft hover:shadow-medium transition-all duration-400 h-full">
                 <div className="relative h-48 md:h-52 overflow-hidden">
-                  <img src="/assets/interior-result-D7Q-zQDz.jpg" alt="Residential Painting" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <Image src="/assets/optimized/interior-result-D7Q-zQDz.a0d0139ed7.webp" alt="Residential Painting" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                   <div className="absolute top-4 left-4 w-10 h-10 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-lg font-display shadow-md">
                     {"01"}
                   </div>
@@ -85,7 +88,7 @@ export default function Home() {
             <div className="group relative" style={{animationDelay: "100ms"}}>
               <div className="bg-card rounded-xl overflow-hidden border border-border/50 hover:border-primary/30 shadow-soft hover:shadow-medium transition-all duration-400 h-full">
                 <div className="relative h-48 md:h-52 overflow-hidden">
-                  <img src="/assets/drywall-work-CszORa0v.jpg" alt="Drywall Installation" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <Image src="/assets/optimized/drywall-work-CszORa0v.cc87cd7b49.webp" alt="Drywall Installation" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                   <div className="absolute top-4 left-4 w-10 h-10 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-lg font-display shadow-md">
                     {"02"}
                   </div>
@@ -119,7 +122,7 @@ export default function Home() {
             <div className="group relative" style={{animationDelay: "200ms"}}>
               <div className="bg-card rounded-xl overflow-hidden border border-border/50 hover:border-primary/30 shadow-soft hover:shadow-medium transition-all duration-400 h-full">
                 <div className="relative h-48 md:h-52 overflow-hidden">
-                  <img src="/assets/exterior-painting-BLV8y_gb.jpg" alt="Drywall Repair" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <Image src="/assets/optimized/exterior-painting-BLV8y_gb.a53d293bd2.webp" alt="Drywall Repair" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                   <div className="absolute top-4 left-4 w-10 h-10 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-lg font-display shadow-md">
                     {"03"}
                   </div>
@@ -183,19 +186,19 @@ export default function Home() {
                 </p>
               </div>
               <div className="flex items-center gap-6 md:gap-8">
-                <img src="/assets/pdca-logo-CU8hLrdp.png" alt="PDCA - Painting Contractors Association" className="h-12 md:h-16 w-auto object-contain" />
-                <img src="/assets/expertise-badge-C1LZECpy.webp" alt="Expertise.com - Best Painters in Marin County 2022" className="h-16 md:h-20 w-auto object-contain" />
+                <Image src="/assets/optimized/pdca-logo-CU8hLrdp.ad8131da90.webp" alt="PDCA - Painting Contractors Association" className="h-12 md:h-16 w-auto object-contain" />
+                <Image src="/assets/optimized/expertise-badge-C1LZECpy.0ec49b5ecf.webp" alt="Expertise.com - Best Painters in Marin County 2022" className="h-16 md:h-20 w-auto object-contain" />
               </div>
             </div>
             <div className="relative rounded-2xl overflow-hidden shadow-strong">
               <div className="h-full min-h-[280px] sm:min-h-[350px] lg:min-h-[500px]">
-                <iframe src="https://www.youtube.com/embed/NCbjJ6J2e9Y?rel=0&modestbranding=1" title="Tradesman Painting & Drywall - Company Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen={true} loading="lazy" className="w-full h-full absolute inset-0" />
+                <VideoPreview videoId="NCbjJ6J2e9Y" title="Tradesman Painting & Drywall - Company Video" className="w-full h-full absolute inset-0" />
               </div>
             </div>
           </div>
         </div>
       </section>
-      <section id="services" className="py-12 md:py-16 lg:py-20 relative" style={{backgroundImage: "linear-gradient(rgba(30, 35, 48, 0.92), rgba(30, 35, 48, 0.95)), url(\"/assets/paint-bg-services-Dfnuqpeg.jpg\")", backgroundSize: "cover", backgroundPosition: "center center", backgroundAttachment: "fixed"}}>
+      <DeferredBackground as="section" id="services" className="py-12 md:py-16 lg:py-20 relative" style={{backgroundImage: "linear-gradient(rgba(30, 35, 48, 0.92), rgba(30, 35, 48, 0.95)), url(\"/assets/optimized/paint-bg-services-Dfnuqpeg.3082537af6.webp\")", backgroundSize: "cover", backgroundPosition: "center center", backgroundAttachment: "fixed"}}>
         <div className="container mx-auto px-4 md:px-8 lg:px-20 relative z-10">
           <div className="text-center mb-8 md:mb-12">
             <span className="inline-flex items-center justify-center gap-2 text-primary mb-4">
@@ -212,7 +215,7 @@ export default function Home() {
           </div>
           <ServicesTabs />
         </div>
-      </section>
+      </DeferredBackground>
       <section className="py-16 md:py-24 bg-white relative overflow-hidden border-t border-slate-100">
         <div className="container mx-auto px-4 md:px-8 lg:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-[4.2fr_5.8fr] gap-12 lg:gap-16 items-center">
@@ -420,7 +423,7 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <div className="grid lg:grid-cols-2">
           <div className="relative h-64 sm:h-80 lg:h-auto lg:min-h-[600px]">
-            <img src="/assets/paint-pouring-BYDbWU_z.jpg" alt="Professional painter pouring paint" className="w-full h-full object-cover" />
+            <Image src="/assets/optimized/paint-pouring-BYDbWU_z.34a5fb7afe.webp" alt="Professional painter pouring paint" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-foreground/50 lg:hidden" />
           </div>
           <div className="bg-foreground py-12 px-6 md:py-16 md:px-12 lg:py-20 lg:px-16 xl:px-20">
@@ -584,9 +587,9 @@ export default function Home() {
         </div>
       </section>
       <section className="py-12 md:py-20 lg:py-20 relative overflow-hidden">
-        <div className="absolute inset-0 z-0 bg-fixed bg-center bg-cover" style={{backgroundImage: "url(\"/assets/paint-bg-projects-DDmL-5gE.jpg\")", backgroundAttachment: "fixed"}}>
+        <DeferredBackground as="div" className="absolute inset-0 z-0 bg-fixed bg-center bg-cover" style={{backgroundImage: "url(\"/assets/optimized/paint-bg-projects-DDmL-5gE.5f80898692.webp\")", backgroundAttachment: "fixed"}}>
           <div className="absolute inset-0 bg-foreground/85" />
-        </div>
+        </DeferredBackground>
         <div className="container mx-auto px-4 md:px-8 lg:px-20 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <span className="inline-flex items-center gap-2 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium tracking-wider uppercase bg-primary/20 text-primary-foreground">

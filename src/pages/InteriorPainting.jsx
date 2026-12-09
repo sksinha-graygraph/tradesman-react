@@ -1,3 +1,4 @@
+import Image from "../components/Image.jsx";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import "../styles/interior-painting.css";
@@ -66,7 +67,7 @@ export default function InteriorPainting() {
             <p>Different spaces take different kinds of abuse. Living rooms work great with warm tones that feel open when guests visit. Bedrooms usually call for low-key, calm colors that help you wind down. High-traffic spots like hallways and kitchens need durable paint that scrubs down without fading or peeling.</p>
             <p>At Tradesman Painting &amp; Drywall, we focus on the core steps that make paint last. We take time on surface prep, apply even coats, and cut clean lines along your baseboards. Looking to touch up a single room? Or repaint your entire floor plan? We make sure the finished job looks sharp.</p>
           </div>
-          <figure className="interior-routines__photo"><img src="/assets/interior-repaints-1-CVo_xODD.jpg" alt="" loading="lazy" /></figure>
+          <figure className="interior-routines__photo"><Image src="/assets/optimized/interior-repaints-1-CVo_xODD.52b4529d2e.webp" alt="" loading="lazy" /></figure>
         </div>
       </section>
 
@@ -84,7 +85,7 @@ export default function InteriorPainting() {
 
       <section className="interior-color">
         <div className="interior-wrap interior-color__grid">
-          <div className="interior-color__image"><img src="/assets/interior-painting-DWIn7a9u.jpg" alt="" loading="lazy" /></div>
+          <div className="interior-color__image"><Image src="/assets/optimized/interior-painting-DWIn7a9u.7b152e408a.webp" alt="" loading="lazy" /></div>
           <div className="interior-color__copy">
             <h2>Painting Your Home in Marin County</h2>
             <p>Homes in Marin County feature all kinds of unique floor plans and light conditions. Plenty of local homeowners pick pale, airy tones to bounce daylight around. Others use dark accent walls to give a specific room some extra personality.</p>

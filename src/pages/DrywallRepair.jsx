@@ -1,3 +1,5 @@
+import DeferredBackground from "../components/DeferredBackground.jsx";
+import Image from "../components/Image.jsx";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
@@ -28,7 +30,7 @@ export default function DrywallRepair() {
       </div>
       <section aria-label="Notifications alt+T" tabIndex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false" />
       <section className="relative min-h-[65vh] md:min-h-[80vh] text-white overflow-hidden flex items-center pt-16 md:pt-20">
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "url(\"/assets/drywall-work-CszORa0v.jpg\")"}} />
+        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "url(\"/assets/optimized/drywall-work-CszORa0v.cc87cd7b49.webp\")"}} />
         <div className="absolute inset-0 bg-slate-900/70" />
         <div className="container mx-auto px-4 py-12 md:py-20 relative z-10">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
@@ -308,7 +310,7 @@ export default function DrywallRepair() {
         </div>
       </section>
       <section className="py-16 md:py-20 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "url(\"/assets/drywall-texture-5-CZRNiYgJ.jpg\")"}} />
+        <DeferredBackground as="div" className="absolute inset-0 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "url(\"/assets/optimized/drywall-texture-5-CZRNiYgJ.c26ef069ca.webp\")"}} />
         <div className="absolute inset-0 bg-slate-900/85" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12">
@@ -378,13 +380,13 @@ export default function DrywallRepair() {
             <div className="bg-slate-50 rounded-xl overflow-hidden shadow-lg">
               <div className="grid grid-cols-2">
                 <div className="relative">
-                  <img src="/assets/drywall-texture-1-B_RtMFrO.jpg" alt="Before" className="w-full h-40 object-cover" />
+                  <Image src="/assets/optimized/drywall-texture-1-B_RtMFrO.9043849895.webp" alt="Before" className="w-full h-40 object-cover" />
                   <span className="absolute bottom-2 left-2 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
                     {"BEFORE"}
                   </span>
                 </div>
                 <div className="relative">
-                  <img src="/assets/drywall-texture-1-B_RtMFrO.jpg" alt="After" className="w-full h-40 object-cover" />
+                  <Image src="/assets/optimized/drywall-texture-1-B_RtMFrO.9043849895.webp" alt="After" className="w-full h-40 object-cover" />
                   <span className="absolute bottom-2 right-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">
                     {"AFTER"}
                   </span>
@@ -399,13 +401,13 @@ export default function DrywallRepair() {
             <div className="bg-slate-50 rounded-xl overflow-hidden shadow-lg">
               <div className="grid grid-cols-2">
                 <div className="relative">
-                  <img src="/assets/drywall-installation-1-C0mdSS4-.jpg" alt="Before" className="w-full h-40 object-cover" />
+                  <Image src="/assets/optimized/drywall-installation-1-C0mdSS4-.79325fccc8.webp" alt="Before" className="w-full h-40 object-cover" />
                   <span className="absolute bottom-2 left-2 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
                     {"BEFORE"}
                   </span>
                 </div>
                 <div className="relative">
-                  <img src="/assets/drywall-installation-2-NTrNug5M.jpg" alt="After" className="w-full h-40 object-cover" />
+                  <Image src="/assets/optimized/drywall-installation-2-NTrNug5M.e8218ca96b.webp" alt="After" className="w-full h-40 object-cover" />
                   <span className="absolute bottom-2 right-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">
                     {"AFTER"}
                   </span>
@@ -420,13 +422,13 @@ export default function DrywallRepair() {
             <div className="bg-slate-50 rounded-xl overflow-hidden shadow-lg">
               <div className="grid grid-cols-2">
                 <div className="relative">
-                  <img src="/assets/drywall-installation-3-B2FR1aho.jpg" alt="Before" className="w-full h-40 object-cover" />
+                  <Image src="/assets/optimized/drywall-installation-3-B2FR1aho.3255e00675.webp" alt="Before" className="w-full h-40 object-cover" />
                   <span className="absolute bottom-2 left-2 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
                     {"BEFORE"}
                   </span>
                 </div>
                 <div className="relative">
-                  <img src="/assets/drywall-installation-4-Cc7JOQjg.jpg" alt="After" className="w-full h-40 object-cover" />
+                  <Image src="/assets/optimized/drywall-installation-4-Cc7JOQjg.cb3f130686.webp" alt="After" className="w-full h-40 object-cover" />
                   <span className="absolute bottom-2 right-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">
                     {"AFTER"}
                   </span>
@@ -558,7 +560,7 @@ export default function DrywallRepair() {
         </div>
       </section>
       <section className="py-16 md:py-20 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "url(\"/assets/drywall-texture-3-DUDyKNuF.jpg\")"}} />
+        <DeferredBackground as="div" className="absolute inset-0 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "url(\"/assets/optimized/drywall-texture-3-DUDyKNuF.151967c808.webp\")"}} />
         <div className="absolute inset-0 bg-slate-900/85" />
         <div className="container mx-auto px-4 text-center relative z-10">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -681,12 +683,12 @@ export default function DrywallRepair() {
       </div>
       <footer className="relative text-white">
         <div className="absolute inset-0 z-0">
-          <img src="/assets/footer-bg-BaFKJ23i.jpg" alt="" className="w-full h-full object-cover" />
+          <Image src="/assets/optimized/footer-bg-BaFKJ23i.916090b6e5.webp" alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-foreground/85" />
         </div>
         <div className="container mx-auto px-4 md:px-8 lg:px-20 py-8 md:py-12 border-b border-white/10 relative z-10">
           <div className="flex flex-col items-center gap-6 md:gap-8 lg:flex-row lg:justify-between">
-            <img src="/assets/tradesman-logo-_KXd-znu.png" alt="Tradesman Painting & Drywall" className="h-14 md:h-16 lg:h-20 brightness-0 invert" />
+            <Image src="/assets/optimized/tradesman-logo-_KXd-znu.746958b542.webp" alt="Tradesman Painting & Drywall" sizes="180px" className="h-14 md:h-16 lg:h-20 w-auto object-contain shrink-0 brightness-0 invert" />
             <div className="flex flex-col sm:flex-row gap-3 md:gap-4 w-full lg:w-auto max-w-md">
               <div className="relative flex-1">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-mail absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground">

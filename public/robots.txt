@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: http://tradesmanpainting.com/sitemap.xml
+Sitemap: https://www.tradesmanpainting.com/sitemap.xml

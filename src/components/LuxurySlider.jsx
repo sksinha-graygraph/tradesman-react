@@ -1,22 +1,31 @@
+import Image from "./Image.jsx";
 import { useEffect, useState } from "react";
 import slides from "../data/luxuryImages.js";
+import useVisible from "./useVisible.js";
 
 // Image carousel for the Luxury Interior section. Advances every 4 seconds, pauses on hover.
 export default function LuxurySlider() {
   const [current, setCurrent] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [ref, visible] = useVisible();
+  const [visited, setVisited] = useState([0]);
 
   useEffect(() => {
-    if (paused) return undefined;
+    setVisited((previous) => previous.includes(current) ? previous : [...previous, current]);
+  }, [current]);
+
+  useEffect(() => {
+    if (paused || !visible) return undefined;
     const id = setInterval(() => setCurrent((c) => (c + 1) % slides.length), 4000);
     return () => clearInterval(id);
-  }, [paused]);
+  }, [paused, visible]);
 
   const prev = () => setCurrent((c) => (c - 1 + slides.length) % slides.length);
   const next = () => setCurrent((c) => (c + 1) % slides.length);
 
   return (
     <div
+      ref={ref}
       className="relative w-full aspect-[4/3] sm:aspect-[16/10] overflow-hidden rounded-[20px] shadow-xl group/carousel"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
@@ -28,7 +37,7 @@ export default function LuxurySlider() {
             i === current ? "opacity-100 z-10" : "opacity-0 z-0"
           }`}
         >
-          <img src={src} alt={`Luxury transformation slide ${i + 1}`} className="w-full h-full object-cover" />
+          {visited.includes(i) && <Image src={src} alt={`Luxury transformation slide ${i + 1}`} className="w-full h-full object-cover" />}
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/10" />
         </div>
       ))}

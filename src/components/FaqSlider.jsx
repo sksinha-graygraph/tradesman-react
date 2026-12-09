@@ -1,3 +1,4 @@
+import Image from "./Image.jsx";
 import { useCallback, useEffect, useState } from "react";
 import faqs from "../data/faq.js";
 import slides from "../data/contactSlides.js";
@@ -57,7 +58,7 @@ export default function FaqSlider() {
               key={i}
               className={`absolute inset-0 transition-opacity duration-500 ${i === current ? "opacity-100" : "opacity-0"}`}
             >
-              <img src={slide.image} alt={slide.title} loading="lazy" className="w-full h-full object-cover" />
+              <Image src={slide.image} alt={slide.title} loading="lazy" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-4 md:p-6 text-white">
                 <h3 className="text-lg md:text-2xl font-bold font-display mb-1 md:mb-2">{slide.title}</h3>

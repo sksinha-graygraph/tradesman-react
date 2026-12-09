@@ -1,3 +1,5 @@
+import DeferredBackground from "../components/DeferredBackground.jsx";
+import Image from "../components/Image.jsx";
 import { Link } from "react-router-dom";
 
 import BeforeAfterSlider from "../components/BeforeAfterSlider.jsx";
@@ -9,7 +11,7 @@ export default function Projects() {
     <main>
       <section className="relative pt-24 pb-24 lg:pt-40 lg:pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/assets/projects-banner-DudI0Pjr.jpg" alt="" className="w-full h-full object-cover object-center" />
+          <Image src="/assets/optimized/projects-banner-DudI0Pjr.5cdf3563f1.webp" loading="eager" fetchPriority="high" sizes="100vw" alt="" className="w-full h-full object-cover object-center" />
           <div className="absolute inset-0 bg-foreground/85" />
         </div>
         <div className="absolute inset-0 overflow-hidden z-[1]">
@@ -44,7 +46,7 @@ export default function Projects() {
         </div>
         <div className="absolute bottom-0 left-0 right-0 h-1 bg-background" />
       </section>
-      <section id="projects" className="relative" style={{backgroundImage: "linear-gradient(rgba(30, 35, 48, 0.94), rgba(30, 35, 48, 0.96)), url(\"/assets/paint-bg-projects-DDmL-5gE.jpg\")", backgroundSize: "cover", backgroundPosition: "center center", backgroundAttachment: "fixed"}}>
+      <DeferredBackground as="section" id="projects" className="relative" style={{backgroundImage: "linear-gradient(rgba(30, 35, 48, 0.94), rgba(30, 35, 48, 0.96)), url(\"/assets/optimized/paint-bg-projects-DDmL-5gE.5f80898692.webp\")", backgroundSize: "cover", backgroundPosition: "center center", backgroundAttachment: "fixed"}}>
         <div className="container mx-auto px-6 md:px-12 lg:px-20 pt-16 lg:pt-24 pb-8">
           <div className="text-center">
             <span className="inline-flex items-center justify-center gap-2 text-primary mb-4">
@@ -72,7 +74,7 @@ export default function Projects() {
         <ProjectGallery index={5} />
         <ProjectGallery index={6} />
         <ProjectGallery index={7} />
-      </section>
+      </DeferredBackground>
       <section className="py-12 md:py-20 lg:py-20 bg-gradient-to-br from-white via-muted/30 to-white relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_hsl(var(--primary)/0.08)_0%,_transparent_50%)]" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_hsl(var(--primary)/0.06)_0%,_transparent_50%)]" />

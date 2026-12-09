@@ -1,15 +1,16 @@
+import Image from "./Image.jsx";
 import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
     <footer className="relative text-white">
       <div className="absolute inset-0 z-0">
-        {/* <img src="/assets/footer-bg-BaFKJ23i.jpg" alt="" className="w-full h-full object-cover" /> */}
+        {/* <Image src="/assets/optimized/footer-bg-BaFKJ23i.916090b6e5.webp" alt="" className="w-full h-full object-cover" /> */}
         <div className="absolute inset-0 bg-foreground/85" />
       </div>
       <div className="container mx-auto px-4 md:px-8 lg:px-20 py-8 md:py-12 border-b border-white/10 relative z-10">
         <div className="flex flex-col items-center gap-6 md:gap-8 lg:flex-row lg:justify-between">
-          <a href="/"><img src="/assets/tradesman-logo-_KXd-znu.png" alt="Tradesman Painting & Drywall" className="h-14 md:h-16 lg:h-20 brightness-0 invert" /></a>
+          <a href="/" className="shrink-0"><Image src="/assets/optimized/tradesman-logo-_KXd-znu.746958b542.webp" alt="Tradesman Painting & Drywall" sizes="180px" className="h-14 md:h-16 lg:h-20 w-auto object-contain brightness-0 invert" /></a>
           <div className="flex flex-col sm:flex-row gap-3 md:gap-4 w-full lg:w-auto max-w-md">
             <div className="relative flex-1">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-mail absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground">

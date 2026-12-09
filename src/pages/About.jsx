@@ -1,3 +1,6 @@
+import DeferredBackground from "../components/DeferredBackground.jsx";
+import VideoPreview from "../components/VideoPreview.jsx";
+import Image from "../components/Image.jsx";
 import { Link } from "react-router-dom";
 
 import CertificatesCarousel from "../components/CertificatesCarousel.jsx";
@@ -9,7 +12,7 @@ export default function About() {
     <main>
       <section className="relative pt-24 pb-24 lg:pt-40 lg:pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/assets/about-banner-rZeUWmLP.jpg" alt="" className="w-full h-full object-cover object-center" />
+          <Image src="/assets/optimized/about-banner-rZeUWmLP.562885279f.webp" loading="eager" fetchPriority="high" sizes="100vw" alt="" className="w-full h-full object-cover object-center" />
           <div className="absolute inset-0 bg-foreground/85" />
         </div>
         <div className="absolute inset-0 overflow-hidden z-[1]">
@@ -76,19 +79,19 @@ export default function About() {
                 </p>
               </div>
               <div className="flex items-center gap-6 md:gap-8">
-                <img src="/assets/pdca-logo-CU8hLrdp.png" alt="PDCA - Painting Contractors Association" className="h-12 md:h-16 w-auto object-contain" />
-                <img src="/assets/expertise-badge-C1LZECpy.webp" alt="Expertise.com - Best Painters in Marin County 2022" className="h-16 md:h-20 w-auto object-contain" />
+                <Image src="/assets/optimized/pdca-logo-CU8hLrdp.ad8131da90.webp" alt="PDCA - Painting Contractors Association" className="h-12 md:h-16 w-auto object-contain" />
+                <Image src="/assets/optimized/expertise-badge-C1LZECpy.0ec49b5ecf.webp" alt="Expertise.com - Best Painters in Marin County 2022" className="h-16 md:h-20 w-auto object-contain" />
               </div>
             </div>
             <div className="relative rounded-2xl overflow-hidden shadow-strong">
               <div className="h-full min-h-[280px] sm:min-h-[350px] lg:min-h-[500px]">
-                <iframe src="https://www.youtube.com/embed/NCbjJ6J2e9Y?rel=0&modestbranding=1" title="Tradesman Painting & Drywall - Company Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen={true} loading="lazy" className="w-full h-full absolute inset-0" />
+                <VideoPreview videoId="NCbjJ6J2e9Y" title="Tradesman Painting & Drywall - Company Video" className="w-full h-full absolute inset-0" />
               </div>
             </div>
           </div>
         </div>
       </section>
-      <section id="founder" className="py-12 md:py-20 lg:py-20 relative" style={{backgroundImage: "url(\"/assets/slider-gradient-bg-CAIp_5NV.png\")", backgroundSize: "cover", backgroundPosition: "center center"}}>
+      <DeferredBackground as="section" id="founder" className="py-12 md:py-20 lg:py-20 relative" style={{backgroundImage: "url(\"/assets/optimized/slider-gradient-bg-CAIp_5NV.a2983b891b.webp\")", backgroundSize: "cover", backgroundPosition: "center center"}}>
         <div className="container mx-auto px-4 md:px-8 lg:px-20">
           <div className="text-center mb-8 md:mb-12">
             <span className="section-badge text-xs md:text-sm">
@@ -104,7 +107,7 @@ export default function About() {
           </div>
           <div className="grid lg:grid-cols-2 gap-8 md:gap-12 lg:gap-16 items-stretch">
             <div className="relative rounded-2xl overflow-hidden shadow-elevated h-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px]">
-              <img src="/assets/founder-perry-B9llnZcV.png" alt="Perry Laycock - Founder of Tradesman Painting & Drywall working on a ceiling" className="w-full h-full object-cover" loading="lazy" />
+              <Image src="/assets/optimized/founder-perry-B9llnZcV.590c2eee58.webp" alt="Perry Laycock - Founder of Tradesman Painting & Drywall working on a ceiling" className="w-full h-full object-cover" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 md:bottom-6 md:left-6 md:right-6">
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-bold font-display text-white">
@@ -148,7 +151,7 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </DeferredBackground>
       <section className="py-12 md:py-20 lg:py-20 relative bg-background">
         <div className="container mx-auto px-4 md:px-8 lg:px-20">
           <div className="text-center mb-8 md:mb-12">
@@ -231,7 +234,7 @@ export default function About() {
       <section className="relative overflow-hidden">
         <div className="grid lg:grid-cols-2">
           <div className="relative h-64 sm:h-80 lg:h-auto lg:min-h-[600px]">
-            <img src="/assets/paint-pouring-BYDbWU_z.jpg" alt="Professional painter pouring paint" className="w-full h-full object-cover" />
+            <Image src="/assets/optimized/paint-pouring-BYDbWU_z.34a5fb7afe.webp" alt="Professional painter pouring paint" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-foreground/50 lg:hidden" />
           </div>
           <div className="bg-foreground py-12 px-6 md:py-16 md:px-12 lg:py-20 lg:px-16 xl:px-20">
@@ -501,43 +504,43 @@ export default function About() {
             <div className="flex -ml-4" style={{transform: "translate3d(0px, 0px, 0px)"}}>
               <div className="min-w-0 shrink-0 grow-0 basis-1/2 md:basis-1/3 lg:basis-1/4 pl-4" style={{transform: "translate3d(0px, 0px, 0px)"}}>
                 <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-medium group">
-                  <img src="/assets/perry-1-CiTJpLzJ.jpeg" alt="Perry spraying texture on scaffolding" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
+                  <Image src="/assets/optimized/perry-1-CiTJpLzJ.8ff49dfa47.webp" alt="Perry spraying texture on scaffolding" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
               </div>
               <div className="min-w-0 shrink-0 grow-0 basis-1/2 md:basis-1/3 lg:basis-1/4 pl-4" style={{transform: "translate3d(0px, 0px, 0px)"}}>
                 <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-medium group">
-                  <img src="/assets/perry-2-C1y_TkMC.jpeg" alt="Perry sanding drywall on a ladder" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center top"}} />
+                  <Image src="/assets/optimized/perry-2-C1y_TkMC.61d5155e09.webp" alt="Perry sanding drywall on a ladder" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center top"}} />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
               </div>
               <div className="min-w-0 shrink-0 grow-0 basis-1/2 md:basis-1/3 lg:basis-1/4 pl-4" style={{transform: "translate3d(0px, 0px, 0px)"}}>
                 <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-medium group">
-                  <img src="/assets/3-DqAH-QQg.png" alt="Perry standing by his PDCA work van" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
+                  <Image src="/assets/optimized/3-DqAH-QQg.6c95b32beb.webp" alt="Perry standing by his PDCA work van" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
               </div>
               <div className="min-w-0 shrink-0 grow-0 basis-1/2 md:basis-1/3 lg:basis-1/4 pl-4" style={{transform: "translate3d(0px, 0px, 0px)"}}>
                 <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-medium group">
-                  <img src="/assets/perry-4-BnWC8gK0.jpeg" alt="Perry using a paint sprayer" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
+                  <Image src="/assets/optimized/perry-4-BnWC8gK0.af4287412b.webp" alt="Perry using a paint sprayer" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
               </div>
               <div className="min-w-0 shrink-0 grow-0 basis-1/2 md:basis-1/3 lg:basis-1/4 pl-4">
                 <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-medium group">
-                  <img src="/assets/perry-5-CHCpqo59.jpeg" alt="Perry at the paint store color studio" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
+                  <Image src="/assets/optimized/perry-5-CHCpqo59.71dfc81bef.webp" alt="Perry at the paint store color studio" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
               </div>
               <div className="min-w-0 shrink-0 grow-0 basis-1/2 md:basis-1/3 lg:basis-1/4 pl-4">
                 <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-medium group">
-                  <img src="/assets/perry-6-CHBd_gz7.jpeg" alt="Perry applying drywall mud with a trowel" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
+                  <Image src="/assets/optimized/perry-6-CHBd_gz7.ad5bbb1103.webp" alt="Perry applying drywall mud with a trowel" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
               </div>
               <div className="min-w-0 shrink-0 grow-0 basis-1/2 md:basis-1/3 lg:basis-1/4 pl-4">
                 <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-medium group">
-                  <img src="/assets/1-CbwXP3Mr.png" alt="Perry Laycock business card - Fine Interior Finishes" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
+                  <Image src="/assets/optimized/1-CbwXP3Mr.a89f2df160.webp" alt="Perry Laycock business card - Fine Interior Finishes" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" style={{objectPosition: "center center"}} />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
               </div>

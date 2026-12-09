@@ -7,6 +7,7 @@
     "dev": "vite",
     "dev:mail": "php -S 127.0.0.1:8000 -t public",
     "test:contact": "node --test tests/contact-endpoint.test.mjs",
+    "test:audit": "npm run build && node --test tests/audit-build.test.mjs",
     "build": "vite build",
     "deploy": "node scripts/deploy.mjs",
     "preview": "vite preview"

@@ -1,3 +1,4 @@
+import Image from "./Image.jsx";
 import { useState } from "react";
 import services from "../data/services.js";
 
@@ -30,7 +31,7 @@ export default function ServicesTabs() {
         {tab.services.map((s) => (
           <div key={s.title} className="group relative overflow-hidden rounded-xl md:rounded-2xl cursor-pointer">
             <div className="aspect-[3/4] overflow-hidden">
-              <img src={s.image} alt={s.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image src={s.image} alt={s.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-3 md:p-4 lg:p-6">

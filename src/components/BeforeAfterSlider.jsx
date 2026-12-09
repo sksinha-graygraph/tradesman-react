@@ -1,3 +1,4 @@
+import Image from "./Image.jsx";
 import { useCallback, useRef, useState } from "react";
 import projects from "../data/beforeAfter.js";
 
@@ -33,11 +34,11 @@ export default function BeforeAfterSlider() {
           onTouchMove={(e) => updateFromClientX(e.touches[0].clientX)}
         >
           <div className="absolute inset-0 bg-muted flex items-center justify-center">
-            <img src={project.afterImage} alt="After transformation" className="w-full h-full object-contain" draggable="false" />
+            <Image src={project.afterImage} alt="After transformation" className="w-full h-full object-contain" draggable="false" />
           </div>
           <div className="absolute inset-0 overflow-hidden bg-muted" style={{ clipPath: `inset(0px ${100 - position}% 0px 0px)` }}>
             <div className="absolute inset-0 flex items-center justify-center">
-              <img src={project.beforeImage} alt="Before transformation" className="w-full h-full object-contain" draggable="false" />
+              <Image src={project.beforeImage} alt="Before transformation" className="w-full h-full object-contain" draggable="false" />
             </div>
           </div>
 

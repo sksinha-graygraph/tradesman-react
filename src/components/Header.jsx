@@ -1,3 +1,4 @@
+import Image from "./Image.jsx";
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 
@@ -16,7 +17,7 @@ export default function Header() {
       <div className="container mx-auto px-4 md:px-8 lg:px-20">
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link to="/" className={navCls(pathname, "/")}>
-            <img src="/assets/tradesman-logo-_KXd-znu.png" alt="Tradesman Painting & Drywall" className="h-12 md:h-16 lg:h-20 w-auto" />
+            <Image loading="eager" sizes="160px" src="/assets/optimized/tradesman-logo-_KXd-znu.746958b542.webp" alt="Tradesman Painting & Drywall" className="h-12 md:h-16 lg:h-20 w-auto" />
           </Link>
           <nav className="hidden lg:flex items-center gap-8">
             <Link to="/" className={navCls(pathname, "/")}>
