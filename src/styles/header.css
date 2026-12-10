@@ -1,0 +1,76 @@
+header .header-desktop-nav {
+  gap: 1rem;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.service-areas {
+  position: relative;
+  font-weight: 500;
+}
+
+.service-areas > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  cursor: pointer;
+  list-style: none;
+  white-space: nowrap;
+}
+
+.service-areas > summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-areas[open] > summary > svg {
+  transform: rotate(180deg);
+}
+
+.service-areas__submenu {
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  left: 0;
+  min-width: 12rem;
+  padding: 0.5rem;
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.5rem;
+  background: hsl(var(--card));
+  box-shadow: var(--shadow-medium);
+}
+
+.service-areas__submenu a {
+  display: block;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.25rem;
+}
+
+.service-areas__submenu a:hover,
+.service-areas__submenu a:focus-visible {
+  background: hsl(var(--muted));
+}
+
+.service-areas--mobile .service-areas__submenu {
+  position: static;
+  margin-top: 0.5rem;
+  padding: 0 0 0 0.75rem;
+  border: 0;
+  border-left: 2px solid hsl(var(--border));
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Keep the expanded navigation from crowding tablet-sized headers. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  header .header-desktop-nav,
+  header .header-desktop-actions {
+    display: none;
+  }
+
+  header .header-menu-toggle {
+    display: block;
+  }
+
+  header .header-mobile-nav {
+    display: flex;
+  }
+}
