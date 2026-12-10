@@ -3,13 +3,14 @@ import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import Home from "./pages/Home.jsx";
-import { pageTitles, canonicalPath, canonicalUrl } from "./data/site.js";
+import { pageTitles, pageDescriptions, defaultDescription, canonicalPath, canonicalUrl } from "./data/site.js";
 
 const About = lazy(() => import("./pages/About.jsx"));
 const Services = lazy(() => import("./pages/Services.jsx"));
 const ResidentialPainting = lazy(() => import("./pages/ResidentialPainting.jsx"));
 const InteriorPainting = lazy(() => import("./pages/InteriorPainting.jsx"));
 const PetalumaLocation = lazy(() => import("./pages/PetalumaLocation.jsx"));
+const SanRafaelLocation = lazy(() => import("./pages/SanRafaelLocation.jsx"));
 const DrywallInstallation = lazy(() => import("./pages/DrywallInstallation.jsx"));
 const DrywallRepair = lazy(() => import("./pages/DrywallRepair.jsx"));
 const Projects = lazy(() => import("./pages/Projects.jsx"));
@@ -24,6 +25,7 @@ const routes = [
   { path: "/residential-painting", Component: ResidentialPainting },
   { path: "/interior-painting", Component: InteriorPainting },
   { path: "/locations/petaluma-ca/", Component: PetalumaLocation },
+  { path: "/locations/san-rafael-ca/", Component: SanRafaelLocation },
   { path: "/drywall-installation", Component: DrywallInstallation },
   { path: "/drywall-repair", Component: DrywallRepair },
   { path: "/projects", Component: Projects },
@@ -47,6 +49,10 @@ export default function App() {
     document.querySelector('meta[name="twitter:url"]').content = url;
     document.querySelector('meta[property="og:title"]').content = title;
     document.querySelector('meta[name="twitter:title"]').content = title;
+    const description = pageDescriptions[preferredPath] ?? defaultDescription;
+    document.querySelector('meta[name="description"]').content = description;
+    document.querySelector('meta[property="og:description"]').content = description;
+    document.querySelector('meta[name="twitter:description"]').content = description;
   }, [pathname, preferredPath]);
 
   // These three landing pages carry their own footer inside the page content

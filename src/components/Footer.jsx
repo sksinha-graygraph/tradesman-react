@@ -88,6 +88,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/locations/san-rafael-ca/" className="text-white/60 hover:text-white transition-colors text-sm md:text-base">
+                  {"\u2022 San Rafael, CA"}
+                </Link>
+              </li>
+              <li>
                 <Link to="/services" className="text-white/60 hover:text-white transition-colors text-sm md:text-base">
                   {"• Our Services"}
                 </Link>

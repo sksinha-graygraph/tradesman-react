@@ -1,6 +1,6 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { resolve, join } from "node:path";
-import { siteOrigin, pageTitles, canonicalUrl } from "../src/data/site.js";
+import { siteOrigin, pageTitles, pageDescriptions, defaultDescription, canonicalUrl } from "../src/data/site.js";
 import dimensions from "../src/data/imageDimensions.json" with { type: "json" };
 import slides from "../src/data/heroSlides.js";
 
@@ -11,6 +11,7 @@ const heroes = {
   "/residential-painting": ["interior-result-", false],
   "/interior-painting": ["interior-result-", false],
   "/locations/petaluma-ca/": ["exterior-painting-tfteCfKm", false],
+  "/locations/san-rafael-ca/": ["interior-result-", false],
   "/drywall-installation": ["drywall-installation-5-", false],
   "/drywall-repair": ["drywall-work-", false],
   "/projects": ["projects-banner-", true],
@@ -61,6 +62,7 @@ export default function seoBuild() {
           .replace(/(<link rel="canonical" href=")[^"]*("\s*\/>)/, `$1${url}$2`)
           .replace(/(<meta (?:property="og:url"|name="twitter:url") content=")[^"]*("\s*\/>)/g, `$1${url}$2`)
           .replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*("\s*\/>)/g, `$1${escapeXml(title)}$2`)
+          .replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description")\s+content=")[^"]*("\s*\/>)/g, `$1${escapeXml(pageDescriptions[path] ?? defaultDescription)}$2`)
           .replace("</head>", `${preloadHero(path)}\n</head>`);
         const directory = join(outDir, path.replace(/^\/|\/$/g, ""));
         await mkdir(directory, { recursive: true });

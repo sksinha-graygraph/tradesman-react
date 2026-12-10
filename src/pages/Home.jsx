@@ -14,7 +14,7 @@ import CertificatesCarousel from "../components/CertificatesCarousel.jsx";
 import TestimonialsCarousel from "../components/TestimonialsCarousel.jsx";
 
 import FaqSlider from "../components/FaqSlider.jsx";
-import faqs from "../data/faq.js";
+import faqs from "../data/homepageFaq.js";
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -655,7 +655,7 @@ export default function Home() {
       </section>
       <section className="py-12 md:py-20 lg:py-20 bg-background">
         <div className="container mx-auto px-4 md:px-8 lg:px-20">
-          <FaqSlider />
+          <FaqSlider faqs={faqs} />
         </div>
       </section>
     </main>

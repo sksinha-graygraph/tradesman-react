@@ -4,8 +4,19 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import titles from "../src/routes.json" with { type: "json" };
 import images from "../src/data/imageDimensions.json" with { type: "json" };
+import { pageDescriptions } from "../src/data/site.js";
 
 const origin = "https://www.tradesmanpainting.com";
+
+test("page-specific descriptions appear in built search and social metadata", async () => {
+  for (const [route, description] of Object.entries(pageDescriptions)) {
+    const html = await readFile(join("dist", route.replace(/^\/|\/$/g, ""), "index.html"), "utf8");
+    for (const attribute of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
+      const tag = html.match(new RegExp(`<meta ${attribute}\\s+content="([^"]+)"`));
+      assert.equal(tag?.[1], description, `${route}: ${attribute}`);
+    }
+  }
+});
 
 test("every public page has exactly one self-referencing canonical in built HTML", async () => {
   for (const [route, title] of Object.entries(titles)) {

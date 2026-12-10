@@ -1,11 +1,11 @@
 import Image from "./Image.jsx";
 import { useCallback, useEffect, useState } from "react";
-import faqs from "../data/faq.js";
+import defaultFaqs from "../data/faq.js";
 import slides from "../data/contactSlides.js";
 
 // Two-column block: an accordion of FAQs on the left and an image slider on the right.
 // The slider auto-advances every 5 seconds and has prev/next arrows plus dots.
-export default function FaqSlider() {
+export default function FaqSlider({ faqs = defaultFaqs }) {
   const [openIndex, setOpenIndex] = useState(-1);
   const [current, setCurrent] = useState(0);
 
