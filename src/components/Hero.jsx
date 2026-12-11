@@ -65,14 +65,14 @@ export default function Hero() {
             </span>
           </div>
           <div className="overflow-hidden">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight font-display text-white mb-1 transition-all duration-700 delay-100 opacity-100 translate-y-0">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight font-display text-white mb-1 transition-all duration-700 delay-100 opacity-100 translate-y-0">
               {slides[current].title}
-            </h1>
+            </h2>
           </div>
           <div className="overflow-hidden">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight font-display text-white mb-5 md:mb-6 transition-all duration-700 delay-200 opacity-100 translate-y-0">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight font-display text-white mb-5 md:mb-6 transition-all duration-700 delay-200 opacity-100 translate-y-0">
               {slides[current].subtitle}
-            </h1>
+            </h2>
           </div>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 transition-all duration-700 delay-300 opacity-100 translate-y-0">
             <button className="inline-flex items-center justify-center gap-2 whitespace-nowrap ring-offset-background ease-in-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:scale-105 hover:shadow-lg h-10 bg-secondary hover:bg-primary hover:text-primary-foreground text-secondary-foreground px-5 py-4 md:px-6 md:py-5 text-sm md:text-base group font-semibold rounded-md transition-all duration-300">

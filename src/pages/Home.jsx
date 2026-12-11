@@ -15,6 +15,7 @@ import TestimonialsCarousel from "../components/TestimonialsCarousel.jsx";
 
 import FaqSlider from "../components/FaqSlider.jsx";
 import faqs from "../data/homepageFaq.js";
+import "../styles/home.css";
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -34,7 +35,16 @@ export default function Home() {
     <main className="pt-20">
       <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       <Hero />
-      <section className="py-16 md:py-24 bg-muted/30">
+      <div className="home-intro">
+        <div className="container mx-auto px-4 md:px-8 lg:px-20">
+          <h1 className="home-intro-title font-display">
+            <span className="home-intro-location">Trusted Marin County</span>{" "}
+            <span className="home-intro-services">Painting Contractors &amp; Drywall Experts</span>
+          </h1>
+          <span className="home-intro-rule" aria-hidden="true" />
+        </div>
+      </div>
+      <section className="py-16 md:py-24 bg-muted/30" style={{ paddingTop: "1rem" }}>
         <div className="container mx-auto px-4 md:px-8 lg:px-20">
           <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
             <span className="section-badge mx-auto">
