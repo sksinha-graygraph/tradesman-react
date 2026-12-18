@@ -26,6 +26,23 @@
   background: #fff;
 }
 
+.san-rafael-page .interior-contact__inner {
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.san-rafael-page .interior-contact p {
+  max-width: none;
+}
+
+@media (min-width: 561px) {
+  .san-rafael-page .interior-contact__actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+  }
+}
+
 .san-rafael-page .interior-contact h3,
 .san-rafael-page .interior-faq__heading h3 {
   font-size: clamp(32px, 4vw, 48px);
