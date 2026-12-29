@@ -12,7 +12,7 @@ export default function ResidentialPainting() {
       description.name = "description";
       document.head.appendChild(description);
     }
-    description.content = "Get professional house painting in Marin County, CA. Our residential painters in Novato provide quality interior and exterior painting services.";
+    description.content = "House painting in Marin County from experienced Marin County house painters. Tradesman Painting & Drywall provides interior and exterior painting, drywall repair, and cabinet painting.";
 
     return () => {
       if (previousDescription === undefined) {
@@ -48,13 +48,13 @@ export default function ResidentialPainting() {
                 </span>
               </div>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
-                {"Transform Your Home With "}
-                <span className="text-[#faa619]">
-                  {"Professional Residential Painting"}
-                </span>
+                {"House Painting in Marin County"}
               </h1>
               <p className="text-lg md:text-xl text-white/80">
-                {"Interior & exterior painting with flawless finishes"}
+                {"Make your home look brand new with our house painting in Marin County. As experienced Marin County house painters, Tradesman Painting & Drywall will be happy to help refresh your home. Our painting services include wall repairs and new painting designs."}
+              </p>
+              <p className="text-white/80">
+                {"We've been painting and repairing homes since 1998. As trusted house painters Novato homeowners can rely on, we also offer wall repairs and cabinet painting."}
               </p>
               <ul className="space-y-3">
                 <li className="flex items-center gap-3">
@@ -269,10 +269,10 @@ export default function ResidentialPainting() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-              {"Our Painting Services"}
+              {"Our Professional Services"}
             </h2>
             <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-              {"Complete residential painting solutions for every need"}
+              {"We decorate and repair houses to make them aesthetically pleasing. Our crew listens to your requirements and works carefully. As residential house painters in Novato, we focus on your needs and the details of each project."}
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -284,10 +284,10 @@ export default function ResidentialPainting() {
                 </svg>
               </div>
               <h3 className="text-lg font-bold text-slate-900 mb-2">
-                {"Interior Painting"}
+                {"Drywall and Wall Repair"}
               </h3>
               <p className="text-slate-600 text-sm">
-                {"Transform every room with beautiful, lasting color"}
+                {"We repair holes, cracks and wall damage. We also install new drywall and repair wall stains."}
               </p>
             </div>
             <div className="bg-white rounded-xl p-6 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-slate-100 group">
@@ -299,10 +299,10 @@ export default function ResidentialPainting() {
                 </svg>
               </div>
               <h3 className="text-lg font-bold text-slate-900 mb-2">
-                {"Exterior Painting"}
+                {"Painting and Finishing"}
               </h3>
               <p className="text-slate-600 text-sm">
-                {"Boost curb appeal with weather-resistant finishes"}
+                {"We provide interior and exterior house painting to refresh your home."}
               </p>
             </div>
             <div className="bg-white rounded-xl p-6 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-slate-100 group">
@@ -316,10 +316,10 @@ export default function ResidentialPainting() {
                 </svg>
               </div>
               <h3 className="text-lg font-bold text-slate-900 mb-2">
-                {"Wall Repainting & Color Refresh"}
+                {"Wall Treatments and Surface Finishes"}
               </h3>
               <p className="text-slate-600 text-sm">
-                {"Update your space with trending colors"}
+                {"We create new finishes for your walls."}
               </p>
             </div>
             <div className="bg-white rounded-xl p-6 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-slate-100 group">
@@ -330,10 +330,10 @@ export default function ResidentialPainting() {
                 </svg>
               </div>
               <h3 className="text-lg font-bold text-slate-900 mb-2">
-                {"Touch-Ups & Refinishing"}
+                {"Interior Decorating"}
               </h3>
               <p className="text-slate-600 text-sm">
-                {"Restore worn areas to like-new condition"}
+                {"We help you design your interiors."}
               </p>
             </div>
           </div>
@@ -345,10 +345,10 @@ export default function ResidentialPainting() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              {"Our Painting Process"}
+              {"Why Choose Tradesman Painting & Drywall?"}
             </h2>
             <p className="text-lg text-white/70 max-w-2xl mx-auto">
-              {"A proven approach for stunning, lasting results"}
+              {"Painting starts with proper preparation. We provide both painting and wall repair services, so you do not need two separate teams."}
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
@@ -359,10 +359,10 @@ export default function ResidentialPainting() {
                 </span>
               </div>
               <h3 className="text-xl font-bold mb-2">
-                {"Color Consultation"}
+                {"Trusted Local Experience"}
               </h3>
               <p className="text-white/70">
-                {"We help you choose the perfect colors for your home"}
+                {"Since 1998, we have been dedicated to providing quality service."}
               </p>
               <div className="hidden md:block absolute top-8 left-[60%] w-[80%] h-0.5 bg-white/20" />
             </div>
@@ -373,10 +373,10 @@ export default function ResidentialPainting() {
                 </span>
               </div>
               <h3 className="text-xl font-bold mb-2">
-                {"Surface Preparation"}
+                {"Quality Materials"}
               </h3>
               <p className="text-white/70">
-                {"Thorough prep work for a flawless, lasting finish"}
+                {"As your Marin County painting contractor, we use high-quality paint."}
               </p>
               <div className="hidden md:block absolute top-8 left-[60%] w-[80%] h-0.5 bg-white/20" />
             </div>
@@ -387,10 +387,10 @@ export default function ResidentialPainting() {
                 </span>
               </div>
               <h3 className="text-xl font-bold mb-2">
-                {"Professional Painting & Cleanup"}
+                {"Careful, Detailed Work"}
               </h3>
               <p className="text-white/70">
-                {"Expert application and spotless cleanup"}
+                {"We listen to your requirements and complete every task with care."}
               </p>
             </div>
           </div>
@@ -585,7 +585,7 @@ export default function ResidentialPainting() {
             {"Refresh Your Home Today – Free Estimate"}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {"Let our expert painters transform your space with beautiful, lasting color."}
+            {"Ready to refresh your home? Contact Tradesman Painting & Drywall for a free quote or service estimate."}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a href="tel:+14155044968" className="flex items-center gap-3 bg-white text-[#faa619] font-bold py-4 px-8 rounded-xl text-lg hover:bg-slate-100 transition-all shadow-lg">
@@ -613,9 +613,9 @@ export default function ResidentialPainting() {
           <div className="max-w-3xl mx-auto space-y-4">
             <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50">
               <button className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-100 transition-colors">
-                <span className="font-semibold text-slate-900 pr-4">
-                  {"What paint brands do you use?"}
-                </span>
+                <h4 className="font-semibold text-slate-900 pr-4">
+                  {"How much does house painting in Marin County cost?"}
+                </h4>
                 <span className="w-8 h-8 rounded-full bg-[#faa619] flex items-center justify-center flex-shrink-0 shadow-md">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-sparkles w-4 h-4 text-white transition-transform">
                     <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
@@ -626,12 +626,13 @@ export default function ResidentialPainting() {
                   </svg>
                 </span>
               </button>
+              <p className="px-5 pb-5 text-slate-600">{"Costs depend on your home's size, paint, and repair needs. Contact Tradesman Painting & Drywall for a free quote."}</p>
             </div>
             <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50">
               <button className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-100 transition-colors">
-                <span className="font-semibold text-slate-900 pr-4">
-                  {"How long does a typical painting project take?"}
-                </span>
+                <h4 className="font-semibold text-slate-900 pr-4">
+                  {"How do I choose Marin County house painters?"}
+                </h4>
                 <span className="w-8 h-8 rounded-full bg-[#faa619] flex items-center justify-center flex-shrink-0 shadow-md">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-sparkles w-4 h-4 text-white transition-transform">
                     <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
@@ -642,12 +643,13 @@ export default function ResidentialPainting() {
                   </svg>
                 </span>
               </button>
+              <p className="px-5 pb-5 text-slate-600">{"Look for local experience, quality materials, and careful work. Tradesman Painting & Drywall has served homeowners since 1998."}</p>
             </div>
             <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50">
               <button className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-100 transition-colors">
-                <span className="font-semibold text-slate-900 pr-4">
-                  {"Do you protect my furniture and floors?"}
-                </span>
+                <h4 className="font-semibold text-slate-900 pr-4">
+                  {"Do house painters in Novato offer drywall repair?"}
+                </h4>
                 <span className="w-8 h-8 rounded-full bg-[#faa619] flex items-center justify-center flex-shrink-0 shadow-md">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-sparkles w-4 h-4 text-white transition-transform">
                     <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
@@ -658,12 +660,13 @@ export default function ResidentialPainting() {
                   </svg>
                 </span>
               </button>
+              <p className="px-5 pb-5 text-slate-600">{"Yes. Tradesman Painting & Drywall provides wall repairs and painting services."}</p>
             </div>
             <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50">
               <button className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-100 transition-colors">
-                <span className="font-semibold text-slate-900 pr-4">
-                  {"How is pricing determined?"}
-                </span>
+                <h4 className="font-semibold text-slate-900 pr-4">
+                  {"What do residential house painters in Novato offer?"}
+                </h4>
                 <span className="w-8 h-8 rounded-full bg-[#faa619] flex items-center justify-center flex-shrink-0 shadow-md">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-sparkles w-4 h-4 text-white transition-transform">
                     <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
@@ -674,6 +677,7 @@ export default function ResidentialPainting() {
                   </svg>
                 </span>
               </button>
+              <p className="px-5 pb-5 text-slate-600">{"Services include interior and exterior painting, cabinet painting, wall repairs, and finishing."}</p>
             </div>
           </div>
         </div>

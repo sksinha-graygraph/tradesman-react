@@ -12,7 +12,7 @@ export default function DrywallRepair() {
       description.name = "description";
       document.head.appendChild(description);
     }
-    description.content = "Need reliable drywall repair near you? Get professional drywall crack and water damage repair services. Restore damaged walls with quality drywall solutions.";
+    description.content = "Need drywall repair in Novato or Marin County? Tradesman Painting & Drywall repairs cracks, holes, nail pops, loose seams, and water damage.";
 
     return () => {
       if (previousDescription === undefined) {
@@ -35,14 +35,9 @@ export default function DrywallRepair() {
         <div className="container mx-auto px-4 py-12 md:py-20 relative z-10">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             <div className="space-y-6">
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
-                {"Fast, Clean Drywall Repair That Makes Damage "}
-                <span className="text-[#faa619]">
-                  {"Disappear"}
-                </span>
-              </h1>
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">{"Drywall Repair in Novato and Marin County"}</h1>
               <p className="text-lg md:text-xl text-white/80">
-                {"Cracks, holes, and water damage repaired seamlessly"}
+                {"Looking for drywall repair near me? Tradesman Painting & Drywall repairs cracks in walls, holes, dents, water damage, nail pops, and loose joints in Novato and Marin County. In addition, we offer drywall services such as wall repair, wall finish repair, painting, and wall care. We also offer home design services."}
               </p>
               <ul className="space-y-3">
                 <li className="flex items-center gap-3">
@@ -254,11 +249,9 @@ export default function DrywallRepair() {
       <section className="py-16 md:py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-              {"Problems We Fix"}
-            </h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">{"Drywall Problems We Fix"}</h2>
             <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-              {"No drywall damage is too big or too small. We've seen it all and fixed it all."}
+              {"We have been painting homes and doing drywall since 1998. We strive to do our work neatly and smoothly."}
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -270,7 +263,7 @@ export default function DrywallRepair() {
                 {"Cracked Walls"}
               </h3>
               <p className="text-slate-600 text-sm">
-                {"Settlement cracks, stress fractures, and hairline cracks fixed seamlessly"}
+                {"Our drywall crack repair service fixes cracks from home settling, stress, and small lines."}
               </p>
             </div>
             <div className="bg-slate-50 rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-slate-100">
@@ -281,7 +274,7 @@ export default function DrywallRepair() {
                 {"Holes & Dents"}
               </h3>
               <p className="text-slate-600 text-sm">
-                {"From doorknob damage to large holes, we restore your walls perfectly"}
+                {"We repair holes, dents, popped nails, and loose taped seams. If necessary, we match the wall color so the repair is seamless."}
               </p>
             </div>
             <div className="bg-slate-50 rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-slate-100">
@@ -292,7 +285,7 @@ export default function DrywallRepair() {
                 {"Water Damage"}
               </h3>
               <p className="text-slate-600 text-sm">
-                {"Bubbling, staining, and soft spots from leaks repaired completely"}
+                {"Need water damage drywall repair near me? We inspect bubbles, stains, or weak areas from leaks and advise whether the wall needs repair or replacement."}
               </p>
             </div>
             <div className="bg-slate-50 rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-slate-100">
@@ -303,7 +296,7 @@ export default function DrywallRepair() {
                 {"Nail Pops & Seams"}
               </h3>
               <p className="text-slate-600 text-sm">
-                {"Visible nail heads and tape seams made invisible again"}
+                {"We repair popped nails and loose taped seams, and can match wall color so the repair blends in."}
               </p>
             </div>
           </div>
@@ -315,10 +308,10 @@ export default function DrywallRepair() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              {"How It Works"}
+              {"Our Drywall Repair Process"}
             </h2>
             <p className="text-lg text-white/70 max-w-2xl mx-auto">
-              {"Getting your walls repaired is simple and hassle-free"}
+              {"Our drywall repair services follow three easy steps."}
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
@@ -329,10 +322,10 @@ export default function DrywallRepair() {
                 </span>
               </div>
               <h3 className="text-xl font-bold mb-2">
-                {"Request Free Estimate"}
+                {"Request"}
               </h3>
               <p className="text-white/70">
-                {"Fill out our quick form or call us directly"}
+                {"Complete our form or contact us for a free quote."}
               </p>
               <div className="hidden md:block absolute top-8 left-[60%] w-[80%] h-0.5 bg-white/20" />
             </div>
@@ -343,10 +336,10 @@ export default function DrywallRepair() {
                 </span>
               </div>
               <h3 className="text-xl font-bold mb-2">
-                {"On-Site Inspection"}
+                {"Inspection"}
               </h3>
               <p className="text-white/70">
-                {"We assess the damage and provide clear, upfront pricing"}
+                {"We inspect the damage, discuss repair options, and provide clear pricing."}
               </p>
               <div className="hidden md:block absolute top-8 left-[60%] w-[80%] h-0.5 bg-white/20" />
             </div>
@@ -357,10 +350,10 @@ export default function DrywallRepair() {
                 </span>
               </div>
               <h3 className="text-xl font-bold mb-2">
-                {"Professional Repair"}
+                {"Repair"}
               </h3>
               <p className="text-white/70">
-                {"Clean, expert repair with minimal disruption to your home"}
+                {"Our team completes the agreed repairs with quality results in mind."}
               </p>
             </div>
           </div>
@@ -373,8 +366,11 @@ export default function DrywallRepair() {
               {"Before & After Gallery"}
             </h2>
             <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-              {"See the quality of our work for yourself"}
+              {"Check out our before-and-after photos to see wall repairs, texture matching, and drywall work."}
             </p>
+            <Link to="/projects" className="inline-block mt-4 text-[#faa619] font-semibold hover:underline">
+              {"View Tradesman Painting & Drywall projects today"}
+            </Link>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-slate-50 rounded-xl overflow-hidden shadow-lg">
@@ -593,69 +589,25 @@ export default function DrywallRepair() {
             </h2>
           </div>
           <div className="max-w-3xl mx-auto space-y-4">
-            <div className="border border-slate-200 rounded-xl overflow-hidden">
-              <button className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-50 transition-colors">
-                <span className="font-semibold text-slate-900 pr-4">
-                  {"How much does drywall repair cost?"}
-                </span>
-                <span className="w-8 h-8 rounded-full bg-[#faa619] flex items-center justify-center flex-shrink-0 shadow-md">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-sparkles w-4 h-4 text-white transition-transform">
-                    <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
-                    <path d="M20 3v4" />
-                    <path d="M22 5h-4" />
-                    <path d="M4 17v2" />
-                    <path d="M5 18H3" />
-                  </svg>
-                </span>
-              </button>
+            <div className="border border-slate-200 rounded-xl p-5">
+              <h4 className="font-semibold text-slate-900 mb-2">{"How much do drywall repair services cost?"}</h4>
+              <p className="text-slate-600">{"The cost depends on the damage, repair size, and wall finish. Tradesman Painting & Drywall offers free estimates to help you plan your repair."}</p>
             </div>
-            <div className="border border-slate-200 rounded-xl overflow-hidden">
-              <button className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-50 transition-colors">
-                <span className="font-semibold text-slate-900 pr-4">
-                  {"How long does the repair take?"}
-                </span>
-                <span className="w-8 h-8 rounded-full bg-[#faa619] flex items-center justify-center flex-shrink-0 shadow-md">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-sparkles w-4 h-4 text-white transition-transform">
-                    <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
-                    <path d="M20 3v4" />
-                    <path d="M22 5h-4" />
-                    <path d="M4 17v2" />
-                    <path d="M5 18H3" />
-                  </svg>
-                </span>
-              </button>
+            <div className="border border-slate-200 rounded-xl p-5">
+              <h4 className="font-semibold text-slate-900 mb-2">{"Can drywall cracks be repaired?"}</h4>
+              <p className="text-slate-600">{"Yes. Drywall crack repair can fix small cracks, stress cracks, and cracks from home settling."}</p>
             </div>
-            <div className="border border-slate-200 rounded-xl overflow-hidden">
-              <button className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-50 transition-colors">
-                <span className="font-semibold text-slate-900 pr-4">
-                  {"Do you match existing paint and texture?"}
-                </span>
-                <span className="w-8 h-8 rounded-full bg-[#faa619] flex items-center justify-center flex-shrink-0 shadow-md">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-sparkles w-4 h-4 text-white transition-transform">
-                    <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
-                    <path d="M20 3v4" />
-                    <path d="M22 5h-4" />
-                    <path d="M4 17v2" />
-                    <path d="M5 18H3" />
-                  </svg>
-                </span>
-              </button>
+            <div className="border border-slate-200 rounded-xl p-5">
+              <h4 className="font-semibold text-slate-900 mb-2">{"How long does drywall repair take?"}</h4>
+              <p className="text-slate-600">{"Small repairs may take less time, while large repairs need more work and drying time."}</p>
             </div>
-            <div className="border border-slate-200 rounded-xl overflow-hidden">
-              <button className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-50 transition-colors">
-                <span className="font-semibold text-slate-900 pr-4">
-                  {"Is there a lot of cleanup involved?"}
-                </span>
-                <span className="w-8 h-8 rounded-full bg-[#faa619] flex items-center justify-center flex-shrink-0 shadow-md">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-sparkles w-4 h-4 text-white transition-transform">
-                    <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
-                    <path d="M20 3v4" />
-                    <path d="M22 5h-4" />
-                    <path d="M4 17v2" />
-                    <path d="M5 18H3" />
-                  </svg>
-                </span>
-              </button>
+            <div className="border border-slate-200 rounded-xl p-5">
+              <h4 className="font-semibold text-slate-900 mb-2">{"Can you match my wall texture and paint?"}</h4>
+              <p className="text-slate-600">{"Yes. Tradesman Painting & Drywall can match wall texture and color to help repairs blend in."}</p>
+            </div>
+            <div className="border border-slate-200 rounded-xl p-5">
+              <h4 className="font-semibold text-slate-900 mb-2">{"Can water-damaged drywall be repaired?"}</h4>
+              <p className="text-slate-600">{"Water damage drywall repair may work for small areas. Soft or badly damaged drywall may need replacement."}</p>
             </div>
           </div>
         </div>
